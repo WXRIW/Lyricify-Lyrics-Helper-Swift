@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "cases": [
+    {
+      "id": "lys-basic",
+      "input": "Inputs/lys-basic.txt",
+      "rawType": "LyricifySyllable"
+    },
+    {
+      "id": "lys-qrc-mixed",
+      "input": "Inputs/lys-qrc-mixed.txt",
+      "rawType": "LyricifySyllable"
+    },
+    {
+      "id": "lyl-basic",
+      "input": "Inputs/lyl-basic.txt",
+      "rawType": "LyricifyLines"
+    },
+    {
+      "id": "lrc-offset-positive",
+      "input": "Inputs/lrc-offset-positive.txt",
+      "rawType": "Lrc"
+    },
+    {
+      "id": "lrc-offset-negative",
+      "input": "Inputs/lrc-offset-negative.txt",
+      "rawType": "Lrc"
+    },
+    {
+      "id": "lrc-offset-late",
+      "input": "Inputs/lrc-offset-late.txt",
+      "rawType": "Lrc"
+    },
+    {
+      "id": "lrc-whitespace-duplicates",
+      "input": "Inputs/lrc-whitespace-duplicates.txt",
+      "rawType": "Lrc"
+    },
+    {
+      "id": "lrc-utf16",
+      "input": "Inputs/lrc-utf16.txt",
+      "rawType": "Lrc"
+    },
+    {
+      "id": "lrc-empty",
+      "input": "Inputs/lrc-empty.txt",
+      "rawType": "Lrc"
+    },
+    {
+      "id": "qrc-basic",
+      "input": "Inputs/qrc-basic.txt",
+      "rawType": "Qrc"
+    },
+    {
+      "id": "krc-basic",
+      "input": "Inputs/krc-basic.txt",
+      "rawType": "Krc"
+    },
+    {
+      "id": "yrc-basic",
+      "input": "Inputs/yrc-basic.txt",
+      "rawType": "Yrc"
+    },
+    {
+      "id": "ttml-multilingual-background",
+      "input": "Inputs/ttml-multilingual-background.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "ttml-line-unsynced",
+      "input": "Inputs/ttml-line-unsynced.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "ttml-entities-unicode",
+      "input": "Inputs/ttml-entities-unicode.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "ttml-empty-pronunciation",
+      "input": "Inputs/ttml-empty-pronunciation.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "ttml-duplicate-key",
+      "input": "Inputs/ttml-duplicate-key.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "ttml-dtd",
+      "input": "Inputs/ttml-dtd.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "ttml-malformed",
+      "input": "Inputs/ttml-malformed.txt",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "spotify-line-synced",
+      "input": "Inputs/spotify-line-synced.txt",
+      "rawType": "Spotify"
+    },
+    {
+      "id": "spotify-syllable-synced",
+      "input": "Inputs/spotify-syllable-synced.txt",
+      "rawType": "Spotify"
+    },
+    {
+      "id": "spotify-unsynced",
+      "input": "Inputs/spotify-unsynced.txt",
+      "rawType": "Spotify"
+    },
+    {
+      "id": "musixmatch-rich",
+      "input": "Inputs/musixmatch-rich.txt",
+      "rawType": "Musixmatch"
+    },
+    {
+      "id": "musixmatch-subtitle",
+      "input": "Inputs/musixmatch-subtitle.txt",
+      "rawType": "Musixmatch"
+    },
+    {
+      "id": "qrc-full-unhandled",
+      "input": "Inputs/qrc-full-unhandled.txt",
+      "rawType": "QrcFull"
+    },
+    {
+      "id": "yrc-full-unhandled",
+      "input": "Inputs/yrc-full-unhandled.txt",
+      "rawType": "YrcFull"
+    },
+    {
+      "id": "apple-json-unhandled",
+      "input": "Inputs/apple-json-unhandled.txt",
+      "rawType": "AppleJson"
+    },
+    {
+      "id": "unknown-empty",
+      "input": "Inputs/unknown-empty.txt",
+      "rawType": "Unknown"
+    }
+  ]
+}

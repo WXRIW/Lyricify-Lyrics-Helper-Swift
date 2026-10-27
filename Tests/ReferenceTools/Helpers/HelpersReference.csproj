@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="$(UpstreamRoot)/Lyricify.Lyrics.Helper/**/*.cs" Exclude="$(UpstreamRoot)/Lyricify.Lyrics.Helper/obj/**;$(UpstreamRoot)/Lyricify.Lyrics.Helper/bin/**" />
+    <PackageReference Include="CHTCHSConv" Version="1.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="SharpZipLib" Version="1.4.2" />
+  </ItemGroup>
+  <Target Name="RequireUpstream" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(UpstreamRoot)/Lyricify.Lyrics.Helper/Lyricify.Lyrics.Helper.csproj')" Text="Pass -p:UpstreamRoot=ABSOLUTE_PATH_TO_FIXED_CSHARP_CHECKOUT." />
+  </Target>
+</Project>

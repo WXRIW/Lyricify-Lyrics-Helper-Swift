@@ -1,0 +1,6 @@
+[ar:A]
+[ar:B]
+[length: 42 ]
+[length:bad]
+[offset: +10 ]
+[1000,2000]North

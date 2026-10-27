@@ -1,0 +1,2 @@
+[ar:A][ti:North][length: 42 ][length:bad][offset: 5 ]
+[00:01]Star

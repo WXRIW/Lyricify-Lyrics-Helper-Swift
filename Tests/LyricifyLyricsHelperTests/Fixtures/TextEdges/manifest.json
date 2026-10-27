@@ -1,0 +1,722 @@
+{
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "cases": [
+    {
+      "id": "lrc-inline-time",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-inline-time.txt"
+    },
+    {
+      "id": "lrc-leading-noise",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-leading-noise.txt"
+    },
+    {
+      "id": "lrc-adjacent-tag",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-adjacent-tag.txt"
+    },
+    {
+      "id": "lrc-adjacent-attribute",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-adjacent-attribute.txt"
+    },
+    {
+      "id": "lrc-spaced-tag",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-spaced-tag.txt"
+    },
+    {
+      "id": "lrc-duplicate-tags",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-duplicate-tags.txt"
+    },
+    {
+      "id": "lrc-empty-eof",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-empty-eof.txt"
+    },
+    {
+      "id": "lrc-empty-newline",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-empty-newline.txt"
+    },
+    {
+      "id": "lrc-empty-before-next",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-empty-before-next.txt"
+    },
+    {
+      "id": "lrc-empty-two-newlines",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-empty-two-newlines.txt"
+    },
+    {
+      "id": "lrc-one-char-eof",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-one-char-eof.txt"
+    },
+    {
+      "id": "lrc-literal-bracket-eof",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-literal-bracket-eof.txt"
+    },
+    {
+      "id": "lrc-open-bracket-eof",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-open-bracket-eof.txt"
+    },
+    {
+      "id": "lrc-attribute-adjacent",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-attribute-adjacent.txt"
+    },
+    {
+      "id": "lrc-attribute-multiline",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-attribute-multiline.txt"
+    },
+    {
+      "id": "lrc-attribute-after-body",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-attribute-after-body.txt"
+    },
+    {
+      "id": "lrc-malformed-attribute",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-malformed-attribute.txt"
+    },
+    {
+      "id": "lrc-offset-letters",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-offset-letters.txt"
+    },
+    {
+      "id": "lrc-offset-blank",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-offset-blank.txt"
+    },
+    {
+      "id": "lrc-offset-inline",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-offset-inline.txt"
+    },
+    {
+      "id": "lrc-minutes-only",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-minutes-only.txt"
+    },
+    {
+      "id": "lrc-dot-separators",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-dot-separators.txt"
+    },
+    {
+      "id": "lrc-fraction-empty",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-fraction-empty.txt"
+    },
+    {
+      "id": "lrc-fraction-long",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-fraction-long.txt"
+    },
+    {
+      "id": "lrc-fraction-letters",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-fraction-letters.txt"
+    },
+    {
+      "id": "lrc-seconds-letter",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-seconds-letter.txt"
+    },
+    {
+      "id": "lrc-negative-time",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-negative-time.txt"
+    },
+    {
+      "id": "lrc-overflow-time",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-overflow-time.txt"
+    },
+    {
+      "id": "lrc-cr-only",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-cr-only.txt"
+    },
+    {
+      "id": "lrc-crlf-double",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-crlf-double.txt"
+    },
+    {
+      "id": "lrc-whitespace",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-whitespace.txt"
+    },
+    {
+      "id": "lrc-embedded-control",
+      "rawType": "Lrc",
+      "input": "Inputs/lrc-embedded-control.txt"
+    },
+    {
+      "id": "lyl-headers",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-headers.txt"
+    },
+    {
+      "id": "lyl-headers-inline",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-headers-inline.txt"
+    },
+    {
+      "id": "lyl-blank-header-gap",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-blank-header-gap.txt"
+    },
+    {
+      "id": "lyl-cr-only",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-cr-only.txt"
+    },
+    {
+      "id": "lyl-crlf",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-crlf.txt"
+    },
+    {
+      "id": "lyl-empty",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-empty.txt"
+    },
+    {
+      "id": "lyl-spaces",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-spaces.txt"
+    },
+    {
+      "id": "lyl-trailing",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-trailing.txt"
+    },
+    {
+      "id": "qrc-headers",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-headers.txt"
+    },
+    {
+      "id": "qrc-headers-inline",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-headers-inline.txt"
+    },
+    {
+      "id": "qrc-blank-header-gap",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-blank-header-gap.txt"
+    },
+    {
+      "id": "qrc-cr-only",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-cr-only.txt"
+    },
+    {
+      "id": "qrc-crlf",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-crlf.txt"
+    },
+    {
+      "id": "qrc-empty",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-empty.txt"
+    },
+    {
+      "id": "qrc-spaces",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-spaces.txt"
+    },
+    {
+      "id": "qrc-trailing",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-trailing.txt"
+    },
+    {
+      "id": "lys-headers",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-headers.txt"
+    },
+    {
+      "id": "lys-headers-inline",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-headers-inline.txt"
+    },
+    {
+      "id": "lys-blank-header-gap",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-blank-header-gap.txt"
+    },
+    {
+      "id": "lys-cr-only",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-cr-only.txt"
+    },
+    {
+      "id": "lys-crlf",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-crlf.txt"
+    },
+    {
+      "id": "lys-empty",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-empty.txt"
+    },
+    {
+      "id": "lys-spaces",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-spaces.txt"
+    },
+    {
+      "id": "lys-trailing",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-trailing.txt"
+    },
+    {
+      "id": "lyl-signed-fields",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-signed-fields.txt"
+    },
+    {
+      "id": "lyl-midline-close",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-midline-close.txt"
+    },
+    {
+      "id": "lyl-extra-comma",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-extra-comma.txt"
+    },
+    {
+      "id": "lyl-offset-overflow",
+      "rawType": "LyricifyLines",
+      "input": "Inputs/lyl-offset-overflow.txt"
+    },
+    {
+      "id": "qrc-zero-matches",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-zero-matches.txt"
+    },
+    {
+      "id": "qrc-negative-syllable",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-negative-syllable.txt"
+    },
+    {
+      "id": "qrc-trailing-text",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-trailing-text.txt"
+    },
+    {
+      "id": "qrc-middle-newline",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-middle-newline.txt"
+    },
+    {
+      "id": "qrc-line-overflow",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-line-overflow.txt"
+    },
+    {
+      "id": "qrc-offset-overflow",
+      "rawType": "Qrc",
+      "input": "Inputs/qrc-offset-overflow.txt"
+    },
+    {
+      "id": "lys-explicit-bg",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-explicit-bg.txt"
+    },
+    {
+      "id": "lys-implicit-bg-eof",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-implicit-bg-eof.txt"
+    },
+    {
+      "id": "lys-implicit-bg-middle",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-implicit-bg-middle.txt"
+    },
+    {
+      "id": "lys-signed-property",
+      "rawType": "LyricifySyllable",
+      "input": "Inputs/lys-signed-property.txt"
+    },
+    {
+      "id": "krc-metadata",
+      "rawType": "Krc",
+      "input": "Inputs/krc-metadata.txt"
+    },
+    {
+      "id": "krc-invalid-language",
+      "rawType": "Krc",
+      "input": "Inputs/krc-invalid-language.txt"
+    },
+    {
+      "id": "krc-empty-language",
+      "rawType": "Krc",
+      "input": "Inputs/krc-empty-language.txt"
+    },
+    {
+      "id": "krc-translation-placeholder",
+      "rawType": "Krc",
+      "input": "Inputs/krc-translation-placeholder.txt"
+    },
+    {
+      "id": "krc-garbage-leading",
+      "rawType": "Krc",
+      "input": "Inputs/krc-garbage-leading.txt"
+    },
+    {
+      "id": "krc-cr-only",
+      "rawType": "Krc",
+      "input": "Inputs/krc-cr-only.txt"
+    },
+    {
+      "id": "krc-signed-fields",
+      "rawType": "Krc",
+      "input": "Inputs/krc-signed-fields.txt"
+    },
+    {
+      "id": "krc-other-third",
+      "rawType": "Krc",
+      "input": "Inputs/krc-other-third.txt"
+    },
+    {
+      "id": "krc-literal-angle",
+      "rawType": "Krc",
+      "input": "Inputs/krc-literal-angle.txt"
+    },
+    {
+      "id": "krc-trailing-angle",
+      "rawType": "Krc",
+      "input": "Inputs/krc-trailing-angle.txt"
+    },
+    {
+      "id": "krc-empty-text",
+      "rawType": "Krc",
+      "input": "Inputs/krc-empty-text.txt"
+    },
+    {
+      "id": "krc-no-tags",
+      "rawType": "Krc",
+      "input": "Inputs/krc-no-tags.txt"
+    },
+    {
+      "id": "krc-overflow",
+      "rawType": "Krc",
+      "input": "Inputs/krc-overflow.txt"
+    },
+    {
+      "id": "krc-empty",
+      "rawType": "Krc",
+      "input": "Inputs/krc-empty.txt"
+    },
+    {
+      "id": "yrc-trailing-space",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-trailing-space.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-empty",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-empty.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-blank",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-blank.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-only-credit",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-only-credit.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-only-credit-newline",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-only-credit-newline.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-both-credits",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-both-credits.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-leading-spaces",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-leading-spaces.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-credit-null",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-credit-null.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-credit-missing",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-credit-missing.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-credit-number-string",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-credit-number-string.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-writers-order",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-writers-order.txt",
+      "bodyOnly": false
+    },
+    {
+      "id": "yrc-cr-only",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-cr-only.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-blank-between",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-blank-between.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-literal-parentheses",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-literal-parentheses.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-literal-brackets",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-literal-brackets.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-literal-comma",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-literal-comma.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-comma-number",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-comma-number.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-negative-syllable",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-negative-syllable.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-unknown-third",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-unknown-third.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-missing-final-text",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-missing-final-text.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-untimed-row",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-untimed-row.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "yrc-overflow",
+      "rawType": "Yrc",
+      "input": "Inputs/yrc-overflow.txt",
+      "bodyOnly": true
+    },
+    {
+      "id": "spotify-missing-lines",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-missing-lines.txt"
+    },
+    {
+      "id": "spotify-null-lines",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-null-lines.txt"
+    },
+    {
+      "id": "spotify-null-row",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-null-row.txt"
+    },
+    {
+      "id": "spotify-missing-words",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-missing-words.txt"
+    },
+    {
+      "id": "spotify-null-words",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-null-words.txt"
+    },
+    {
+      "id": "spotify-numeric-strings",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-numeric-strings.txt"
+    },
+    {
+      "id": "spotify-whitespace-time",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-whitespace-time.txt"
+    },
+    {
+      "id": "spotify-bool-words",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-bool-words.txt"
+    },
+    {
+      "id": "spotify-unknown-sync",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-unknown-sync.txt"
+    },
+    {
+      "id": "spotify-syllable-remainder",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-syllable-remainder.txt"
+    },
+    {
+      "id": "spotify-syllable-negative",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-syllable-negative.txt"
+    },
+    {
+      "id": "spotify-syllable-whitespace",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-syllable-whitespace.txt"
+    },
+    {
+      "id": "spotify-null-syllable",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-null-syllable.txt"
+    },
+    {
+      "id": "spotify-case-insensitive",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-case-insensitive.txt"
+    },
+    {
+      "id": "spotify-null",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-null.txt"
+    },
+    {
+      "id": "spotify-empty",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-empty.txt"
+    },
+    {
+      "id": "spotify-array",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-array.txt"
+    },
+    {
+      "id": "spotify-trailing-comma",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-trailing-comma.txt"
+    },
+    {
+      "id": "spotify-comment",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-comment.txt"
+    },
+    {
+      "id": "spotify-single-quotes",
+      "rawType": "Spotify",
+      "input": "Inputs/spotify-single-quotes.txt"
+    },
+    {
+      "id": "musix-plain",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-plain.txt"
+    },
+    {
+      "id": "musix-status-string",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-status-string.txt"
+    },
+    {
+      "id": "musix-status-float",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-status-float.txt"
+    },
+    {
+      "id": "musix-status-bool",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-status-bool.txt"
+    },
+    {
+      "id": "musix-body-number",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-body-number.txt"
+    },
+    {
+      "id": "musix-body-space",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-body-space.txt"
+    },
+    {
+      "id": "musix-rich-null-fallback",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-rich-null-fallback.txt"
+    },
+    {
+      "id": "musix-rich-missing-words",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-rich-missing-words.txt"
+    },
+    {
+      "id": "musix-rich-default-times",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-rich-default-times.txt"
+    },
+    {
+      "id": "musix-rich-empty-words",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-rich-empty-words.txt"
+    },
+    {
+      "id": "musix-rich-string-times",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-rich-string-times.txt"
+    },
+    {
+      "id": "musix-rich-missing-char",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-rich-missing-char.txt"
+    },
+    {
+      "id": "musix-subtitle-inline",
+      "rawType": "Musixmatch",
+      "input": "Inputs/musix-subtitle-inline.txt"
+    }
+  ]
+}

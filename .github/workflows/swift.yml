@@ -1,0 +1,19 @@
+name: Swift package
+on: [push, pull_request]
+jobs:
+  package:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline reference integrity
+        run: |
+          python3 Scripts/reference.py check
+          python3 Scripts/ttml_reference.py check
+          python3 Scripts/helper_reference.py check
+          python3 Scripts/text_reference.py check
+      - name: Swift tests
+        run: swift test
+      - name: Independent consumer example
+        run: swift run --package-path Examples/Console HelperExample
+      - name: iOS library build
+        run: xcodebuild -scheme LyricifyLyricsHelper -destination 'generic/platform=iOS Simulator' -derivedDataPath .build/ios CODE_SIGNING_ALLOWED=NO build

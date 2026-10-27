@@ -1,0 +1,3250 @@
+{
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "strings": [
+    {
+      "input": "",
+      "duoSpaces": "",
+      "tripleSpaces": "",
+      "comma": "",
+      "duoNewlines": "",
+      "carriageReturns": "",
+      "controls": "",
+      "fixIWords": "",
+      "upperFirst": "",
+      "brackets": null,
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "",
+      "number": false,
+      "emoji": false,
+      "toSC": "",
+      "toTC": "",
+      "canStartNewLine": false
+    },
+    {
+      "input": "  ",
+      "duoSpaces": " ",
+      "tripleSpaces": "  ",
+      "comma": " ",
+      "duoNewlines": "  ",
+      "carriageReturns": "  ",
+      "controls": "  ",
+      "fixIWords": "  ",
+      "upperFirst": "  ",
+      "brackets": null,
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "",
+      "number": false,
+      "emoji": false,
+      "toSC": "  ",
+      "toTC": "  ",
+      "canStartNewLine": true
+    },
+    {
+      "input": "a  b   c",
+      "duoSpaces": "a b c",
+      "tripleSpaces": "a  b  c",
+      "comma": "a b c",
+      "duoNewlines": "a  b   c",
+      "carriageReturns": "a  b   c",
+      "controls": "a  b   c",
+      "fixIWords": "a  b   c",
+      "upperFirst": "A  b   c",
+      "brackets": "a  b   c",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "a b  c",
+      "number": false,
+      "emoji": false,
+      "toSC": "a  b   c",
+      "toTC": "a  b   c",
+      "canStartNewLine": false
+    },
+    {
+      "input": "a,b, c",
+      "duoSpaces": "a,b, c",
+      "tripleSpaces": "a,b, c",
+      "comma": "a, b, c",
+      "duoNewlines": "a,b, c",
+      "carriageReturns": "a,b, c",
+      "controls": "a,b, c",
+      "fixIWords": "a,b, c",
+      "upperFirst": "A,b, c",
+      "brackets": "a,b, c",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "a,b, c",
+      "number": false,
+      "emoji": false,
+      "toSC": "a,b, c",
+      "toTC": "a,b, c",
+      "canStartNewLine": false
+    },
+    {
+      "input": "a\r\n\n\nb",
+      "duoSpaces": "a\r\n\n\nb",
+      "tripleSpaces": "a\r\n\n\nb",
+      "comma": "a\r\n\n\nb",
+      "duoNewlines": "a\r\nb",
+      "carriageReturns": "a\n\n\nb",
+      "controls": "a\n\n\nb",
+      "fixIWords": "a\r\n\n\nb",
+      "upperFirst": "A\r\n\n\nb",
+      "brackets": "a\r\n\n\nb",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "a\r\n\n\nb",
+      "number": false,
+      "emoji": false,
+      "toSC": "a\r\n\n\nb",
+      "toTC": "a\r\n\n\nb",
+      "canStartNewLine": false
+    },
+    {
+      "input": "i'm here and i know i'll go",
+      "duoSpaces": "i'm here and i know i'll go",
+      "tripleSpaces": "i'm here and i know i'll go",
+      "comma": "i'm here and i know i'll go",
+      "duoNewlines": "i'm here and i know i'll go",
+      "carriageReturns": "i'm here and i know i'll go",
+      "controls": "i'm here and i know i'll go",
+      "fixIWords": "I'm here and I know I'll go",
+      "upperFirst": "I'm here and i know i'll go",
+      "brackets": "i'm here and i know i'll go",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "i'm here and i know i'll go",
+      "number": false,
+      "emoji": false,
+      "toSC": "i'm here and i know i'll go",
+      "toTC": "i'm here and i know i'll go",
+      "canStartNewLine": false
+    },
+    {
+      "input": "（  背景  ）",
+      "duoSpaces": "（ 背景 ）",
+      "tripleSpaces": "（  背景  ）",
+      "comma": "（ 背景 ）",
+      "duoNewlines": "（  背景  ）",
+      "carriageReturns": "（  背景  ）",
+      "controls": "（  背景  ）",
+      "fixIWords": "（  背景  ）",
+      "upperFirst": "（  背景  ）",
+      "brackets": "背景",
+      "hasCJK": true,
+      "hasCJKColon": true,
+      "isCJK": true,
+      "isCJKColon": true,
+      "optimizeCJK": "（  背景  ）",
+      "number": false,
+      "emoji": false,
+      "toSC": "（  背景  ）",
+      "toTC": "（  背景  ）",
+      "canStartNewLine": false
+    },
+    {
+      "input": "甲乙ABC，中文",
+      "duoSpaces": "甲乙ABC，中文",
+      "tripleSpaces": "甲乙ABC，中文",
+      "comma": "甲乙ABC，中文",
+      "duoNewlines": "甲乙ABC，中文",
+      "carriageReturns": "甲乙ABC，中文",
+      "controls": "甲乙ABC，中文",
+      "fixIWords": "甲乙ABC，中文",
+      "upperFirst": "甲乙ABC，中文",
+      "brackets": "甲乙ABC，中文",
+      "hasCJK": true,
+      "hasCJKColon": true,
+      "isCJK": true,
+      "isCJKColon": true,
+      "optimizeCJK": "甲乙 ABC，中文",
+      "number": false,
+      "emoji": false,
+      "toSC": "甲乙ABC，中文",
+      "toTC": "甲乙ABC，中文",
+      "canStartNewLine": false
+    },
+    {
+      "input": "abcかな",
+      "duoSpaces": "abcかな",
+      "tripleSpaces": "abcかな",
+      "comma": "abcかな",
+      "duoNewlines": "abcかな",
+      "carriageReturns": "abcかな",
+      "controls": "abcかな",
+      "fixIWords": "abcかな",
+      "upperFirst": "Abcかな",
+      "brackets": "abcかな",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "abcかな",
+      "number": false,
+      "emoji": false,
+      "toSC": "abcかな",
+      "toTC": "abcかな",
+      "canStartNewLine": false
+    },
+    {
+      "input": "かなabc",
+      "duoSpaces": "かなabc",
+      "tripleSpaces": "かなabc",
+      "comma": "かなabc",
+      "duoNewlines": "かなabc",
+      "carriageReturns": "かなabc",
+      "controls": "かなabc",
+      "fixIWords": "かなabc",
+      "upperFirst": "かなabc",
+      "brackets": "かなabc",
+      "hasCJK": true,
+      "hasCJKColon": true,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "かなabc",
+      "number": false,
+      "emoji": false,
+      "toSC": "かなabc",
+      "toTC": "かなabc",
+      "canStartNewLine": false
+    },
+    {
+      "input": "한글",
+      "duoSpaces": "한글",
+      "tripleSpaces": "한글",
+      "comma": "한글",
+      "duoNewlines": "한글",
+      "carriageReturns": "한글",
+      "controls": "한글",
+      "fixIWords": "한글",
+      "upperFirst": "한글",
+      "brackets": "한글",
+      "hasCJK": true,
+      "hasCJKColon": true,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "한글",
+      "number": false,
+      "emoji": false,
+      "toSC": "한글",
+      "toTC": "한글",
+      "canStartNewLine": false
+    },
+    {
+      "input": "123",
+      "duoSpaces": "123",
+      "tripleSpaces": "123",
+      "comma": "123",
+      "duoNewlines": "123",
+      "carriageReturns": "123",
+      "controls": "123",
+      "fixIWords": "123",
+      "upperFirst": "123",
+      "brackets": "123",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "123",
+      "number": true,
+      "emoji": false,
+      "toSC": "123",
+      "toTC": "123",
+      "canStartNewLine": false
+    },
+    {
+      "input": "١٢٣",
+      "duoSpaces": "١٢٣",
+      "tripleSpaces": "١٢٣",
+      "comma": "١٢٣",
+      "duoNewlines": "١٢٣",
+      "carriageReturns": "١٢٣",
+      "controls": "١٢٣",
+      "fixIWords": "١٢٣",
+      "upperFirst": "١٢٣",
+      "brackets": "١٢٣",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "١٢٣",
+      "number": true,
+      "emoji": false,
+      "toSC": "١٢٣",
+      "toTC": "١٢٣",
+      "canStartNewLine": false
+    },
+    {
+      "input": "：",
+      "duoSpaces": "：",
+      "tripleSpaces": "：",
+      "comma": "：",
+      "duoNewlines": "：",
+      "carriageReturns": "：",
+      "controls": "：",
+      "fixIWords": "：",
+      "upperFirst": "：",
+      "brackets": "：",
+      "hasCJK": false,
+      "hasCJKColon": true,
+      "isCJK": false,
+      "isCJKColon": true,
+      "optimizeCJK": "：",
+      "number": false,
+      "emoji": false,
+      "toSC": "：",
+      "toTC": "：",
+      "canStartNewLine": false
+    },
+    {
+      "input": "☀️",
+      "duoSpaces": "☀️",
+      "tripleSpaces": "☀️",
+      "comma": "☀️",
+      "duoNewlines": "☀️",
+      "carriageReturns": "☀️",
+      "controls": "☀️",
+      "fixIWords": "☀️",
+      "upperFirst": "☀️",
+      "brackets": "☀️",
+      "hasCJK": true,
+      "hasCJKColon": true,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "☀️",
+      "number": false,
+      "emoji": true,
+      "toSC": "☀️",
+      "toTC": "☀️",
+      "canStartNewLine": false
+    },
+    {
+      "input": "😀",
+      "duoSpaces": "😀",
+      "tripleSpaces": "😀",
+      "comma": "😀",
+      "duoNewlines": "😀",
+      "carriageReturns": "😀",
+      "controls": "😀",
+      "fixIWords": "😀",
+      "upperFirst": "😀",
+      "brackets": "😀",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "😀",
+      "number": false,
+      "emoji": true,
+      "toSC": "😀",
+      "toTC": "😀",
+      "canStartNewLine": false
+    },
+    {
+      "input": "傳統中文與歌词",
+      "duoSpaces": "傳統中文與歌词",
+      "tripleSpaces": "傳統中文與歌词",
+      "comma": "傳統中文與歌词",
+      "duoNewlines": "傳統中文與歌词",
+      "carriageReturns": "傳統中文與歌词",
+      "controls": "傳統中文與歌词",
+      "fixIWords": "傳統中文與歌词",
+      "upperFirst": "傳統中文與歌词",
+      "brackets": "傳統中文與歌词",
+      "hasCJK": true,
+      "hasCJKColon": true,
+      "isCJK": true,
+      "isCJKColon": true,
+      "optimizeCJK": "傳統中文與歌词",
+      "number": false,
+      "emoji": false,
+      "toSC": "传统中文与歌词",
+      "toTC": "傳統中文與歌詞",
+      "canStartNewLine": false
+    },
+    {
+      "input": "ßeta",
+      "duoSpaces": "ßeta",
+      "tripleSpaces": "ßeta",
+      "comma": "ßeta",
+      "duoNewlines": "ßeta",
+      "carriageReturns": "ßeta",
+      "controls": "ßeta",
+      "fixIWords": "ßeta",
+      "upperFirst": "ßeta",
+      "brackets": "ßeta",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "ßeta",
+      "number": false,
+      "emoji": false,
+      "toSC": "ßeta",
+      "toTC": "ßeta",
+      "canStartNewLine": false
+    },
+    {
+      "input": "éclair",
+      "duoSpaces": "éclair",
+      "tripleSpaces": "éclair",
+      "comma": "éclair",
+      "duoNewlines": "éclair",
+      "carriageReturns": "éclair",
+      "controls": "éclair",
+      "fixIWords": "éclair",
+      "upperFirst": "Éclair",
+      "brackets": "éclair",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "éclair",
+      "number": false,
+      "emoji": false,
+      "toSC": "éclair",
+      "toTC": "éclair",
+      "canStartNewLine": false
+    },
+    {
+      "input": "éclair",
+      "duoSpaces": "éclair",
+      "tripleSpaces": "éclair",
+      "comma": "éclair",
+      "duoNewlines": "éclair",
+      "carriageReturns": "éclair",
+      "controls": "éclair",
+      "fixIWords": "éclair",
+      "upperFirst": "Éclair",
+      "brackets": "éclair",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "éclair",
+      "number": false,
+      "emoji": false,
+      "toSC": "éclair",
+      "toTC": "éclair",
+      "canStartNewLine": false
+    },
+    {
+      "input": "a\t\u0000b",
+      "duoSpaces": "a\t\u0000b",
+      "tripleSpaces": "a\t\u0000b",
+      "comma": "a\t\u0000b",
+      "duoNewlines": "a\t\u0000b",
+      "carriageReturns": "a\t\u0000b",
+      "controls": "ab",
+      "fixIWords": "a\t\u0000b",
+      "upperFirst": "A\t\u0000b",
+      "brackets": "a\t\u0000b",
+      "hasCJK": false,
+      "hasCJKColon": false,
+      "isCJK": false,
+      "isCJKColon": false,
+      "optimizeCJK": "a\t\u0000b",
+      "number": false,
+      "emoji": false,
+      "toSC": "a\t\u0000b",
+      "toTC": "a\t\u0000b",
+      "canStartNewLine": false
+    }
+  ],
+  "comparisons": [
+    {
+      "left": null,
+      "right": null,
+      "same": true,
+      "whiteSpace": true,
+      "trim": true
+    },
+    {
+      "left": null,
+      "right": "",
+      "same": true,
+      "whiteSpace": true,
+      "trim": true
+    },
+    {
+      "left": null,
+      "right": " ",
+      "same": false,
+      "whiteSpace": true,
+      "trim": true
+    },
+    {
+      "left": "",
+      "right": "\t\n",
+      "same": false,
+      "whiteSpace": true,
+      "trim": true
+    },
+    {
+      "left": "same",
+      "right": "same",
+      "same": true,
+      "whiteSpace": true,
+      "trim": true
+    },
+    {
+      "left": " same ",
+      "right": "same",
+      "same": false,
+      "whiteSpace": false,
+      "trim": true
+    },
+    {
+      "left": "é",
+      "right": "é",
+      "same": false,
+      "whiteSpace": false,
+      "trim": false
+    },
+    {
+      "left": "é",
+      "right": "é",
+      "same": true,
+      "whiteSpace": true,
+      "trim": true
+    },
+    {
+      "left": "é",
+      "right": "É",
+      "same": false,
+      "whiteSpace": false,
+      "trim": false
+    },
+    {
+      "left": " é ",
+      "right": " é ",
+      "same": false,
+      "whiteSpace": false,
+      "trim": false
+    }
+  ],
+  "times": [
+    {
+      "input": "",
+      "value": null
+    },
+    {
+      "input": "1",
+      "value": 1
+    },
+    {
+      "input": "1.5",
+      "value": 1005
+    },
+    {
+      "input": "1.050",
+      "value": 1050
+    },
+    {
+      "input": "1:02",
+      "value": 60000
+    },
+    {
+      "input": "1:02.3",
+      "value": 62003
+    },
+    {
+      "input": "1:2:03.4",
+      "value": 3723004
+    },
+    {
+      "input": "1:2:3:4",
+      "value": 0
+    },
+    {
+      "input": "bad",
+      "value": null
+    },
+    {
+      "input": "-1.5",
+      "value": -995
+    },
+    {
+      "input": " 123 ",
+      "value": 123
+    },
+    {
+      "input": "2147483647",
+      "value": 2147483647
+    },
+    {
+      "input": "2147483648",
+      "value": null
+    }
+  ],
+  "explicit": [
+    {
+      "input": "nothing explicit",
+      "clean": "nothing explicit",
+      "strong": "nothing explicit",
+      "restored": "nothing explicit"
+    },
+    {
+      "input": "fuck FUCK Fuck shit SHIT",
+      "clean": "f**k FUCK F**k s**t SHIT",
+      "strong": "**** FUCK **** **** SHIT",
+      "restored": "fuck FUCK Fuck shit SHIT"
+    },
+    {
+      "input": "ass class grass-ass hoe shoes",
+      "clean": "a*s class grass-a*s h*e shoes",
+      "strong": "*** class grass-*** *** shoes",
+      "restored": "ass class grass-ass hoe shoes"
+    },
+    {
+      "input": "f**k s**t B*tch",
+      "clean": "f**k s**t B*tch",
+      "strong": "**** **** B*tch",
+      "restored": "fuck shit B*tch"
+    },
+    {
+      "input": "motherfucker bitch asshole damn",
+      "clean": "motherf**ker b***h asshole d**n",
+      "strong": "mother****er ***** asshole ****",
+      "restored": "motherfucker bitch asshole damn"
+    },
+    {
+      "input": "Fxxk and f__k",
+      "clean": "Fxxk and f__k",
+      "strong": "Fxxk and f__k",
+      "restored": "Fxxk and f__k"
+    }
+  ],
+  "instrumental": [
+    {
+      "input": null,
+      "value": false
+    },
+    {
+      "input": "",
+      "value": false
+    },
+    {
+      "input": "Pure music",
+      "value": false
+    },
+    {
+      "input": "Instrumental",
+      "value": false
+    },
+    {
+      "input": "纯音乐，请欣赏",
+      "value": true
+    },
+    {
+      "input": "纯音乐",
+      "value": false
+    },
+    {
+      "input": "music",
+      "value": false
+    },
+    {
+      "input": "[Instrumental]",
+      "value": false
+    },
+    {
+      "input": "此歌曲为没有填词的纯音乐，请您欣赏",
+      "value": true
+    }
+  ],
+  "info": [
+    {
+      "input": [
+        "Song - Artist",
+        "词：作者",
+        "曲：作者",
+        "",
+        "First lyric",
+        "Second lyric",
+        "制作人：作者",
+        ""
+      ],
+      "flags": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "heading": 3,
+      "ending": 2
+    },
+    {
+      "input": [
+        "Artist:",
+        "hello",
+        "作词：作者",
+        "world"
+      ],
+      "flags": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "heading": 0,
+      "ending": 0
+    },
+    {
+      "input": [
+        "",
+        "",
+        "first",
+        "next"
+      ],
+      "flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "heading": 0,
+      "ending": 0
+    },
+    {
+      "input": [
+        "one",
+        "Composer: A",
+        "two",
+        "Lyrics: B",
+        ""
+      ],
+      "flags": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "heading": 4,
+      "ending": 2
+    }
+  ],
+  "optimizations": [
+    {
+      "input": [
+        "hel",
+        "lo",
+        " ",
+        "wor",
+        "ld",
+        "!",
+        " "
+      ],
+      "operation": "yrc",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "hello world!",
+        "startTime": 0,
+        "endTime": 500,
+        "duration": 500,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "hello world!",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 500,
+        "durationWithSubLine": 500,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "hel",
+            "startTime": 0,
+            "endTime": 100,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "lo ",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "wor",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "ld!",
+            "startTime": 400,
+            "endTime": 500,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        "hel",
+        "lo",
+        " ",
+        "wor",
+        "ld",
+        "!",
+        " "
+      ],
+      "operation": "musixmatch",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "hello world! ",
+        "startTime": 0,
+        "endTime": 600,
+        "duration": 600,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "hello world! ",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 600,
+        "durationWithSubLine": 600,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "FullSyllableInfo",
+            "text": "hello ",
+            "startTime": 0,
+            "endTime": 200,
+            "duration": 200,
+            "subItems": [
+              {
+                "type": "SyllableInfo",
+                "text": "hel",
+                "startTime": 0,
+                "endTime": 100,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              },
+              {
+                "type": "SyllableInfo",
+                "text": "lo ",
+                "startTime": 100,
+                "endTime": 200,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              }
+            ],
+            "pronunciations": [],
+            "groupPronunciations": []
+          },
+          {
+            "type": "FullSyllableInfo",
+            "text": "world",
+            "startTime": 300,
+            "endTime": 500,
+            "duration": 200,
+            "subItems": [
+              {
+                "type": "SyllableInfo",
+                "text": "wor",
+                "startTime": 300,
+                "endTime": 400,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              },
+              {
+                "type": "SyllableInfo",
+                "text": "ld",
+                "startTime": 400,
+                "endTime": 500,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              }
+            ],
+            "pronunciations": [],
+            "groupPronunciations": []
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "! ",
+            "startTime": 500,
+            "endTime": 600,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        "hel",
+        "lo",
+        " ",
+        "wor",
+        "ld",
+        "!",
+        " "
+      ],
+      "operation": "prepare",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "hello world!",
+        "startTime": 0,
+        "endTime": 700,
+        "duration": 700,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "hello world!",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 700,
+        "durationWithSubLine": 700,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "FullSyllableInfo",
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 200,
+            "duration": 200,
+            "subItems": [
+              {
+                "type": "SyllableInfo",
+                "text": "hel",
+                "startTime": 0,
+                "endTime": 100,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              },
+              {
+                "type": "SyllableInfo",
+                "text": "lo",
+                "startTime": 100,
+                "endTime": 200,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              }
+            ],
+            "pronunciations": [],
+            "groupPronunciations": []
+          },
+          {
+            "type": "SyllableInfo",
+            "text": " ",
+            "startTime": 200,
+            "endTime": 300,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "FullSyllableInfo",
+            "text": "world",
+            "startTime": 300,
+            "endTime": 500,
+            "duration": 200,
+            "subItems": [
+              {
+                "type": "SyllableInfo",
+                "text": "wor",
+                "startTime": 300,
+                "endTime": 400,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              },
+              {
+                "type": "SyllableInfo",
+                "text": "ld",
+                "startTime": 400,
+                "endTime": 500,
+                "duration": 100,
+                "subItems": null,
+                "pronunciations": [],
+                "groupPronunciations": null
+              }
+            ],
+            "pronunciations": [],
+            "groupPronunciations": []
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "!",
+            "startTime": 500,
+            "endTime": 600,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "",
+            "startTime": 600,
+            "endTime": 700,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        "甲",
+        "乙",
+        " ",
+        "word",
+        ",",
+        "",
+        " tail"
+      ],
+      "operation": "yrc",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "甲乙 word, tail",
+        "startTime": 0,
+        "endTime": 700,
+        "duration": 700,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "甲乙 word, tail",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 700,
+        "durationWithSubLine": 700,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "甲",
+            "startTime": 0,
+            "endTime": 100,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "乙 ",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "word,",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": " tail",
+            "startTime": 600,
+            "endTime": 700,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        "甲",
+        "乙",
+        " ",
+        "word",
+        ",",
+        "",
+        " tail"
+      ],
+      "operation": "musixmatch",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "甲乙 word, tail",
+        "startTime": 0,
+        "endTime": 700,
+        "duration": 700,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "甲乙 word, tail",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 700,
+        "durationWithSubLine": 700,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "甲",
+            "startTime": 0,
+            "endTime": 100,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "乙 ",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "word",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": ",",
+            "startTime": 400,
+            "endTime": 500,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": " tail",
+            "startTime": 600,
+            "endTime": 700,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        "甲",
+        "乙",
+        " ",
+        "word",
+        ",",
+        "",
+        " tail"
+      ],
+      "operation": "prepare",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "甲乙 word, tail",
+        "startTime": 0,
+        "endTime": 700,
+        "duration": 700,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "甲乙 word, tail",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 700,
+        "durationWithSubLine": 700,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "甲",
+            "startTime": 0,
+            "endTime": 100,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "乙",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": " ",
+            "startTime": 200,
+            "endTime": 300,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "word",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": ",",
+            "startTime": 400,
+            "endTime": 500,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "",
+            "startTime": 500,
+            "endTime": 600,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": " tail",
+            "startTime": 600,
+            "endTime": 700,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        " ",
+        "A",
+        "-",
+        "B",
+        " ",
+        "C"
+      ],
+      "operation": "yrc",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "A-B C",
+        "startTime": 100,
+        "endTime": 600,
+        "duration": 500,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "A-B C",
+        "startTimeWithSubLine": 100,
+        "endTimeWithSubLine": 600,
+        "durationWithSubLine": 500,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "A",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "-",
+            "startTime": 200,
+            "endTime": 300,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "B ",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "C",
+            "startTime": 500,
+            "endTime": 600,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        " ",
+        "A",
+        "-",
+        "B",
+        " ",
+        "C"
+      ],
+      "operation": "musixmatch",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": " A-B C",
+        "startTime": 0,
+        "endTime": 600,
+        "duration": 600,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": " A-B C",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 600,
+        "durationWithSubLine": 600,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": " ",
+            "startTime": 0,
+            "endTime": 100,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "A",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "-",
+            "startTime": 200,
+            "endTime": 300,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "B ",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "C",
+            "startTime": 500,
+            "endTime": 600,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    },
+    {
+      "input": [
+        " ",
+        "A",
+        "-",
+        "B",
+        " ",
+        "C"
+      ],
+      "operation": "prepare",
+      "value": {
+        "type": "SyllableLineInfo",
+        "text": "A-B C",
+        "startTime": 0,
+        "endTime": 600,
+        "duration": 600,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "A-B C",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 600,
+        "durationWithSubLine": 600,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "",
+            "startTime": 0,
+            "endTime": 100,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "A",
+            "startTime": 100,
+            "endTime": 200,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "-",
+            "startTime": 200,
+            "endTime": 300,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "B",
+            "startTime": 300,
+            "endTime": 400,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": " ",
+            "startTime": 400,
+            "endTime": 500,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "C",
+            "startTime": 500,
+            "endTime": 600,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    }
+  ],
+  "capitalization": [
+    {
+      "input": [
+        "HELLO. I AM HERE",
+        "IT'S A TEST! GOOD",
+        "ONE",
+        "TWO",
+        "THREE",
+        "FOUR",
+        "FIVE",
+        "SIX",
+        "SEVEN",
+        "Mixed"
+      ],
+      "output": [
+        "Hello. I am here",
+        "It's a test! Good",
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "Five",
+        "Six",
+        "Seven",
+        "Mixed"
+      ]
+    },
+    {
+      "input": [
+        "hello. i am here",
+        "it's a test! good"
+      ],
+      "output": [
+        "Hello. I am here",
+        "It's a test! Good"
+      ]
+    },
+    {
+      "input": [
+        "HELLO",
+        "Mixed",
+        "lower"
+      ],
+      "output": [
+        "HELLO",
+        "Mixed",
+        "lower"
+      ]
+    }
+  ],
+  "modelContracts": {
+    "initial": {
+      "type": "FullSyllableLineInfo",
+      "text": "甲乙",
+      "startTime": 0,
+      "endTime": 900,
+      "duration": 900,
+      "alignment": {
+        "name": "Unspecified",
+        "rawValue": 0
+      },
+      "fullText": "甲乙 (背景)",
+      "startTimeWithSubLine": 0,
+      "endTimeWithSubLine": 900,
+      "durationWithSubLine": 900,
+      "subLine": {
+        "type": "FullLineInfo",
+        "text": "背景",
+        "startTime": 0,
+        "endTime": null,
+        "duration": null,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "背景",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": null,
+        "durationWithSubLine": null,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": [],
+        "pronunciations": [],
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllables": [
+        {
+          "type": "FullSyllableInfo",
+          "text": "甲乙",
+          "startTime": 0,
+          "endTime": 900,
+          "duration": 900,
+          "subItems": [
+            {
+              "type": "SyllableInfo",
+              "text": "甲",
+              "startTime": 0,
+              "endTime": 500,
+              "duration": 500,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "jiǎ"
+                  ]
+                },
+                {
+                  "language": "ja-Latn",
+                  "parts": [
+                    "kou"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            },
+            {
+              "type": "SyllableInfo",
+              "text": "乙",
+              "startTime": 500,
+              "endTime": 900,
+              "duration": 400,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "yǐ"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            }
+          ],
+          "pronunciations": [
+            {
+              "language": "zh-Latn-pinyin",
+              "parts": [
+                "jiǎ",
+                "yǐ"
+              ]
+            },
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ],
+          "groupPronunciations": [
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ]
+        }
+      ],
+      "isSyllable": true,
+      "chineseTranslation": "合成测试",
+      "translations": [
+        {
+          "language": "zh",
+          "text": "合成测试"
+        },
+        {
+          "language": "en",
+          "text": "Synthetic test"
+        }
+      ],
+      "pronunciations": [
+        {
+          "language": "zh-Latn-pinyin",
+          "parts": [
+            "jiǎ",
+            "yǐ"
+          ]
+        },
+        {
+          "language": "ja-Latn",
+          "parts": [
+            "kou otsu"
+          ]
+        }
+      ],
+      "pronunciation": "jiǎyǐ",
+      "pronunciationOverride": null,
+      "pronunciationLanguage": null,
+      "unassignedPronunciations": []
+    },
+    "explicitOverride": {
+      "type": "FullSyllableLineInfo",
+      "text": "甲乙",
+      "startTime": 0,
+      "endTime": 900,
+      "duration": 900,
+      "alignment": {
+        "name": "Unspecified",
+        "rawValue": 0
+      },
+      "fullText": "甲乙 (背景)",
+      "startTimeWithSubLine": 0,
+      "endTimeWithSubLine": 900,
+      "durationWithSubLine": 900,
+      "subLine": {
+        "type": "FullLineInfo",
+        "text": "背景",
+        "startTime": 0,
+        "endTime": null,
+        "duration": null,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "背景",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": null,
+        "durationWithSubLine": null,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": [],
+        "pronunciations": [],
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllables": [
+        {
+          "type": "FullSyllableInfo",
+          "text": "甲乙",
+          "startTime": 0,
+          "endTime": 900,
+          "duration": 900,
+          "subItems": [
+            {
+              "type": "SyllableInfo",
+              "text": "甲",
+              "startTime": 0,
+              "endTime": 500,
+              "duration": 500,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "jiǎ"
+                  ]
+                },
+                {
+                  "language": "ja-Latn",
+                  "parts": [
+                    "kou"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            },
+            {
+              "type": "SyllableInfo",
+              "text": "乙",
+              "startTime": 500,
+              "endTime": 900,
+              "duration": 400,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "yǐ"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            }
+          ],
+          "pronunciations": [
+            {
+              "language": "zh-Latn-pinyin",
+              "parts": [
+                "jiǎ",
+                "yǐ"
+              ]
+            },
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ],
+          "groupPronunciations": [
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ]
+        }
+      ],
+      "isSyllable": true,
+      "chineseTranslation": "合成测试",
+      "translations": [
+        {
+          "language": "zh",
+          "text": "合成测试"
+        },
+        {
+          "language": "en",
+          "text": "Synthetic test"
+        }
+      ],
+      "pronunciations": [
+        {
+          "language": "zh-Latn-pinyin",
+          "parts": [
+            "jiǎ",
+            "yǐ"
+          ]
+        },
+        {
+          "language": "ja-Latn",
+          "parts": [
+            "kou otsu"
+          ]
+        }
+      ],
+      "pronunciation": "override",
+      "pronunciationOverride": "override",
+      "pronunciationLanguage": null,
+      "unassignedPronunciations": []
+    },
+    "nilReset": {
+      "type": "FullSyllableLineInfo",
+      "text": "甲乙",
+      "startTime": 0,
+      "endTime": 900,
+      "duration": 900,
+      "alignment": {
+        "name": "Unspecified",
+        "rawValue": 0
+      },
+      "fullText": "甲乙 (背景)",
+      "startTimeWithSubLine": 0,
+      "endTimeWithSubLine": 900,
+      "durationWithSubLine": 900,
+      "subLine": {
+        "type": "FullLineInfo",
+        "text": "背景",
+        "startTime": 0,
+        "endTime": null,
+        "duration": null,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "背景",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": null,
+        "durationWithSubLine": null,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": [],
+        "pronunciations": [],
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllables": [
+        {
+          "type": "FullSyllableInfo",
+          "text": "甲乙",
+          "startTime": 0,
+          "endTime": 900,
+          "duration": 900,
+          "subItems": [
+            {
+              "type": "SyllableInfo",
+              "text": "甲",
+              "startTime": 0,
+              "endTime": 500,
+              "duration": 500,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "jiǎ"
+                  ]
+                },
+                {
+                  "language": "ja-Latn",
+                  "parts": [
+                    "kou"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            },
+            {
+              "type": "SyllableInfo",
+              "text": "乙",
+              "startTime": 500,
+              "endTime": 900,
+              "duration": 400,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "yǐ"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            }
+          ],
+          "pronunciations": [
+            {
+              "language": "zh-Latn-pinyin",
+              "parts": [
+                "jiǎ",
+                "yǐ"
+              ]
+            },
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ],
+          "groupPronunciations": [
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ]
+        }
+      ],
+      "isSyllable": true,
+      "chineseTranslation": "合成测试",
+      "translations": [
+        {
+          "language": "zh",
+          "text": "合成测试"
+        },
+        {
+          "language": "en",
+          "text": "Synthetic test"
+        }
+      ],
+      "pronunciations": [
+        {
+          "language": "zh-Latn-pinyin",
+          "parts": [
+            "jiǎ",
+            "yǐ"
+          ]
+        },
+        {
+          "language": "ja-Latn",
+          "parts": [
+            "kou otsu"
+          ]
+        }
+      ],
+      "pronunciation": "jiǎyǐ",
+      "pronunciationOverride": null,
+      "pronunciationLanguage": null,
+      "unassignedPronunciations": []
+    },
+    "offsetPlus500": {
+      "type": "FullSyllableLineInfo",
+      "text": "甲乙",
+      "startTime": -500,
+      "endTime": 400,
+      "duration": 900,
+      "alignment": {
+        "name": "Unspecified",
+        "rawValue": 0
+      },
+      "fullText": "甲乙 (背景)",
+      "startTimeWithSubLine": -500,
+      "endTimeWithSubLine": 400,
+      "durationWithSubLine": 900,
+      "subLine": {
+        "type": "FullLineInfo",
+        "text": "背景",
+        "startTime": 0,
+        "endTime": null,
+        "duration": null,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "背景",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": null,
+        "durationWithSubLine": null,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": [],
+        "pronunciations": [],
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllables": [
+        {
+          "type": "FullSyllableInfo",
+          "text": "甲乙",
+          "startTime": -500,
+          "endTime": 400,
+          "duration": 900,
+          "subItems": [
+            {
+              "type": "SyllableInfo",
+              "text": "甲",
+              "startTime": -500,
+              "endTime": 0,
+              "duration": 500,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "jiǎ"
+                  ]
+                },
+                {
+                  "language": "ja-Latn",
+                  "parts": [
+                    "kou"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            },
+            {
+              "type": "SyllableInfo",
+              "text": "乙",
+              "startTime": 0,
+              "endTime": 400,
+              "duration": 400,
+              "subItems": null,
+              "pronunciations": [
+                {
+                  "language": "zh-Latn-pinyin",
+                  "parts": [
+                    "yǐ"
+                  ]
+                }
+              ],
+              "groupPronunciations": null
+            }
+          ],
+          "pronunciations": [
+            {
+              "language": "zh-Latn-pinyin",
+              "parts": [
+                "jiǎ",
+                "yǐ"
+              ]
+            },
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ],
+          "groupPronunciations": [
+            {
+              "language": "ja-Latn",
+              "parts": [
+                "kou otsu"
+              ]
+            }
+          ]
+        }
+      ],
+      "isSyllable": true,
+      "chineseTranslation": "合成测试",
+      "translations": [
+        {
+          "language": "zh",
+          "text": "合成测试"
+        },
+        {
+          "language": "en",
+          "text": "Synthetic test"
+        }
+      ],
+      "pronunciations": [
+        {
+          "language": "zh-Latn-pinyin",
+          "parts": [
+            "jiǎ",
+            "yǐ"
+          ]
+        },
+        {
+          "language": "ja-Latn",
+          "parts": [
+            "kou otsu"
+          ]
+        }
+      ],
+      "pronunciation": "jiǎyǐ",
+      "pronunciationOverride": null,
+      "pronunciationLanguage": null,
+      "unassignedPronunciations": []
+    },
+    "nilVersusZero": [
+      {
+        "type": "LineInfo",
+        "text": "unknown",
+        "startTime": null,
+        "endTime": null,
+        "duration": null,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "unknown",
+        "startTimeWithSubLine": null,
+        "endTimeWithSubLine": null,
+        "durationWithSubLine": null,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      {
+        "type": "LineInfo",
+        "text": "zero",
+        "startTime": 0,
+        "endTime": 0,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "zero",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 0,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      }
+    ],
+    "emptySyllables": {
+      "status": "error",
+      "errorType": "System.InvalidOperationException",
+      "parameter": null
+    },
+    "emptyGroup": {
+      "status": "error",
+      "errorType": "System.InvalidOperationException",
+      "parameter": null
+    }
+  },
+  "timeBoundaries": [
+    {
+      "start": 2147483647,
+      "end": -2147483549,
+      "syllable": {
+        "type": "SyllableInfo",
+        "text": "a",
+        "startTime": 2147483647,
+        "endTime": -2147483549,
+        "duration": 100,
+        "subItems": null,
+        "pronunciations": [],
+        "groupPronunciations": null
+      },
+      "group": {
+        "type": "FullSyllableInfo",
+        "text": "a",
+        "startTime": 2147483647,
+        "endTime": -2147483549,
+        "duration": 100,
+        "subItems": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": 2147483647,
+            "endTime": -2147483549,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "pronunciations": [],
+        "groupPronunciations": []
+      },
+      "plain": {
+        "type": "LineInfo",
+        "text": "main",
+        "startTime": 2147483647,
+        "endTime": -2147483549,
+        "duration": 100,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "(sub) main",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 100,
+        "durationWithSubLine": 100,
+        "subLine": {
+          "type": "LineInfo",
+          "text": "sub",
+          "startTime": 0,
+          "endTime": 100,
+          "duration": 100,
+          "alignment": {
+            "name": "Unspecified",
+            "rawValue": 0
+          },
+          "fullText": "sub",
+          "startTimeWithSubLine": 0,
+          "endTimeWithSubLine": 100,
+          "durationWithSubLine": 100,
+          "subLine": null,
+          "syllables": null,
+          "isSyllable": null,
+          "chineseTranslation": null,
+          "translations": null,
+          "pronunciations": null,
+          "pronunciation": null,
+          "pronunciationOverride": null,
+          "pronunciationLanguage": null,
+          "unassignedPronunciations": null
+        },
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllableLine": {
+        "type": "SyllableLineInfo",
+        "text": "ab",
+        "startTime": 2147483647,
+        "endTime": 2147483647,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "ab",
+        "startTimeWithSubLine": 2147483647,
+        "endTimeWithSubLine": 2147483647,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": 2147483647,
+            "endTime": -2147483549,
+            "duration": 100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "b",
+            "startTime": -2147483549,
+            "endTime": 2147483647,
+            "duration": -100,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "offsetPlus100": {
+        "type": "LineInfo",
+        "text": "offset",
+        "startTime": 2147483547,
+        "endTime": 2147483647,
+        "duration": 100,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "offset",
+        "startTimeWithSubLine": 2147483547,
+        "endTimeWithSubLine": 2147483647,
+        "durationWithSubLine": 100,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "lys": "[3]a(2147483647,100)b(-2147483549,-100)\n",
+      "qrc": "[2147483647,0]a(2147483647,100)b(-2147483549,-100)\n",
+      "krc": "[2147483647,0]<0,100,0>a<100,-100,0>b\n",
+      "yrc": "[2147483647,0](2147483647,100,0)a(-2147483549,-100,0)b\n"
+    },
+    {
+      "start": -2147483648,
+      "end": 2147483647,
+      "syllable": {
+        "type": "SyllableInfo",
+        "text": "a",
+        "startTime": -2147483648,
+        "endTime": 2147483647,
+        "duration": -1,
+        "subItems": null,
+        "pronunciations": [],
+        "groupPronunciations": null
+      },
+      "group": {
+        "type": "FullSyllableInfo",
+        "text": "a",
+        "startTime": -2147483648,
+        "endTime": 2147483647,
+        "duration": -1,
+        "subItems": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": -2147483648,
+            "endTime": 2147483647,
+            "duration": -1,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "pronunciations": [],
+        "groupPronunciations": []
+      },
+      "plain": {
+        "type": "LineInfo",
+        "text": "main",
+        "startTime": -2147483648,
+        "endTime": 2147483647,
+        "duration": -1,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "main (sub)",
+        "startTimeWithSubLine": -2147483648,
+        "endTimeWithSubLine": 2147483647,
+        "durationWithSubLine": -1,
+        "subLine": {
+          "type": "LineInfo",
+          "text": "sub",
+          "startTime": 0,
+          "endTime": 100,
+          "duration": 100,
+          "alignment": {
+            "name": "Unspecified",
+            "rawValue": 0
+          },
+          "fullText": "sub",
+          "startTimeWithSubLine": 0,
+          "endTimeWithSubLine": 100,
+          "durationWithSubLine": 100,
+          "subLine": null,
+          "syllables": null,
+          "isSyllable": null,
+          "chineseTranslation": null,
+          "translations": null,
+          "pronunciations": null,
+          "pronunciation": null,
+          "pronunciationOverride": null,
+          "pronunciationLanguage": null,
+          "unassignedPronunciations": null
+        },
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllableLine": {
+        "type": "SyllableLineInfo",
+        "text": "ab",
+        "startTime": -2147483648,
+        "endTime": -2147483648,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "ab",
+        "startTimeWithSubLine": -2147483648,
+        "endTimeWithSubLine": -2147483648,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": -2147483648,
+            "endTime": 2147483647,
+            "duration": -1,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "b",
+            "startTime": 2147483647,
+            "endTime": -2147483648,
+            "duration": 1,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "offsetPlus100": {
+        "type": "LineInfo",
+        "text": "offset",
+        "startTime": 2147483548,
+        "endTime": 2147483547,
+        "duration": -1,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "offset",
+        "startTimeWithSubLine": 2147483548,
+        "endTimeWithSubLine": 2147483547,
+        "durationWithSubLine": -1,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "lys": "[3]a(-2147483648,-1)b(2147483647,1)\n",
+      "qrc": "[-2147483648,0]a(-2147483648,-1)b(2147483647,1)\n",
+      "krc": "[-2147483648,0]<0,-1,0>a<-1,1,0>b\n",
+      "yrc": "[-2147483648,0](-2147483648,-1,0)a(2147483647,1,0)b\n"
+    },
+    {
+      "start": 2147483647,
+      "end": -2147483648,
+      "syllable": {
+        "type": "SyllableInfo",
+        "text": "a",
+        "startTime": 2147483647,
+        "endTime": -2147483648,
+        "duration": 1,
+        "subItems": null,
+        "pronunciations": [],
+        "groupPronunciations": null
+      },
+      "group": {
+        "type": "FullSyllableInfo",
+        "text": "a",
+        "startTime": 2147483647,
+        "endTime": -2147483648,
+        "duration": 1,
+        "subItems": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": 2147483647,
+            "endTime": -2147483648,
+            "duration": 1,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "pronunciations": [],
+        "groupPronunciations": []
+      },
+      "plain": {
+        "type": "LineInfo",
+        "text": "main",
+        "startTime": 2147483647,
+        "endTime": -2147483648,
+        "duration": 1,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "(sub) main",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 100,
+        "durationWithSubLine": 100,
+        "subLine": {
+          "type": "LineInfo",
+          "text": "sub",
+          "startTime": 0,
+          "endTime": 100,
+          "duration": 100,
+          "alignment": {
+            "name": "Unspecified",
+            "rawValue": 0
+          },
+          "fullText": "sub",
+          "startTimeWithSubLine": 0,
+          "endTimeWithSubLine": 100,
+          "durationWithSubLine": 100,
+          "subLine": null,
+          "syllables": null,
+          "isSyllable": null,
+          "chineseTranslation": null,
+          "translations": null,
+          "pronunciations": null,
+          "pronunciation": null,
+          "pronunciationOverride": null,
+          "pronunciationLanguage": null,
+          "unassignedPronunciations": null
+        },
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllableLine": {
+        "type": "SyllableLineInfo",
+        "text": "ab",
+        "startTime": 2147483647,
+        "endTime": 2147483647,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "ab",
+        "startTimeWithSubLine": 2147483647,
+        "endTimeWithSubLine": 2147483647,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": 2147483647,
+            "endTime": -2147483648,
+            "duration": 1,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "b",
+            "startTime": -2147483648,
+            "endTime": 2147483647,
+            "duration": -1,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "offsetPlus100": {
+        "type": "LineInfo",
+        "text": "offset",
+        "startTime": 2147483547,
+        "endTime": 2147483548,
+        "duration": 1,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "offset",
+        "startTimeWithSubLine": 2147483547,
+        "endTimeWithSubLine": 2147483548,
+        "durationWithSubLine": 1,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "lys": "[3]a(2147483647,1)b(-2147483648,-1)\n",
+      "qrc": "[2147483647,0]a(2147483647,1)b(-2147483648,-1)\n",
+      "krc": "[2147483647,0]<0,1,0>a<1,-1,0>b\n",
+      "yrc": "[2147483647,0](2147483647,1,0)a(-2147483648,-1,0)b\n"
+    },
+    {
+      "start": 0,
+      "end": -2147483648,
+      "syllable": {
+        "type": "SyllableInfo",
+        "text": "a",
+        "startTime": 0,
+        "endTime": -2147483648,
+        "duration": -2147483648,
+        "subItems": null,
+        "pronunciations": [],
+        "groupPronunciations": null
+      },
+      "group": {
+        "type": "FullSyllableInfo",
+        "text": "a",
+        "startTime": 0,
+        "endTime": -2147483648,
+        "duration": -2147483648,
+        "subItems": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": 0,
+            "endTime": -2147483648,
+            "duration": -2147483648,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "pronunciations": [],
+        "groupPronunciations": []
+      },
+      "plain": {
+        "type": "LineInfo",
+        "text": "main",
+        "startTime": 0,
+        "endTime": -2147483648,
+        "duration": -2147483648,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "main (sub)",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 100,
+        "durationWithSubLine": 100,
+        "subLine": {
+          "type": "LineInfo",
+          "text": "sub",
+          "startTime": 0,
+          "endTime": 100,
+          "duration": 100,
+          "alignment": {
+            "name": "Unspecified",
+            "rawValue": 0
+          },
+          "fullText": "sub",
+          "startTimeWithSubLine": 0,
+          "endTimeWithSubLine": 100,
+          "durationWithSubLine": 100,
+          "subLine": null,
+          "syllables": null,
+          "isSyllable": null,
+          "chineseTranslation": null,
+          "translations": null,
+          "pronunciations": null,
+          "pronunciation": null,
+          "pronunciationOverride": null,
+          "pronunciationLanguage": null,
+          "unassignedPronunciations": null
+        },
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllableLine": {
+        "type": "SyllableLineInfo",
+        "text": "ab",
+        "startTime": 0,
+        "endTime": 0,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "ab",
+        "startTimeWithSubLine": 0,
+        "endTimeWithSubLine": 0,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": 0,
+            "endTime": -2147483648,
+            "duration": -2147483648,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "b",
+            "startTime": -2147483648,
+            "endTime": 0,
+            "duration": -2147483648,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "offsetPlus100": {
+        "type": "LineInfo",
+        "text": "offset",
+        "startTime": -100,
+        "endTime": 2147483548,
+        "duration": -2147483648,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "offset",
+        "startTimeWithSubLine": -100,
+        "endTimeWithSubLine": 2147483548,
+        "durationWithSubLine": -2147483648,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "lys": "[3]a(0,-2147483648)b(-2147483648,-2147483648)\n",
+      "qrc": "[0,0]a(0,-2147483648)b(-2147483648,-2147483648)\n",
+      "krc": "[0,0]<0,-2147483648,0>a<-2147483648,-2147483648,0>b\n",
+      "yrc": "[0,0](0,-2147483648,0)a(-2147483648,-2147483648,0)b\n"
+    },
+    {
+      "start": -2147483648,
+      "end": 0,
+      "syllable": {
+        "type": "SyllableInfo",
+        "text": "a",
+        "startTime": -2147483648,
+        "endTime": 0,
+        "duration": -2147483648,
+        "subItems": null,
+        "pronunciations": [],
+        "groupPronunciations": null
+      },
+      "group": {
+        "type": "FullSyllableInfo",
+        "text": "a",
+        "startTime": -2147483648,
+        "endTime": 0,
+        "duration": -2147483648,
+        "subItems": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": -2147483648,
+            "endTime": 0,
+            "duration": -2147483648,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "pronunciations": [],
+        "groupPronunciations": []
+      },
+      "plain": {
+        "type": "LineInfo",
+        "text": "main",
+        "startTime": -2147483648,
+        "endTime": 0,
+        "duration": -2147483648,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "main (sub)",
+        "startTimeWithSubLine": -2147483648,
+        "endTimeWithSubLine": 100,
+        "durationWithSubLine": -2147483548,
+        "subLine": {
+          "type": "LineInfo",
+          "text": "sub",
+          "startTime": 0,
+          "endTime": 100,
+          "duration": 100,
+          "alignment": {
+            "name": "Unspecified",
+            "rawValue": 0
+          },
+          "fullText": "sub",
+          "startTimeWithSubLine": 0,
+          "endTimeWithSubLine": 100,
+          "durationWithSubLine": 100,
+          "subLine": null,
+          "syllables": null,
+          "isSyllable": null,
+          "chineseTranslation": null,
+          "translations": null,
+          "pronunciations": null,
+          "pronunciation": null,
+          "pronunciationOverride": null,
+          "pronunciationLanguage": null,
+          "unassignedPronunciations": null
+        },
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllableLine": {
+        "type": "SyllableLineInfo",
+        "text": "ab",
+        "startTime": -2147483648,
+        "endTime": -2147483648,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "ab",
+        "startTimeWithSubLine": -2147483648,
+        "endTimeWithSubLine": -2147483648,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": -2147483648,
+            "endTime": 0,
+            "duration": -2147483648,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "b",
+            "startTime": 0,
+            "endTime": -2147483648,
+            "duration": -2147483648,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "offsetPlus100": {
+        "type": "LineInfo",
+        "text": "offset",
+        "startTime": 2147483548,
+        "endTime": -100,
+        "duration": -2147483648,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "offset",
+        "startTimeWithSubLine": 2147483548,
+        "endTimeWithSubLine": -100,
+        "durationWithSubLine": -2147483648,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "lys": "[3]a(-2147483648,-2147483648)b(0,-2147483648)\n",
+      "qrc": "[-2147483648,0]a(-2147483648,-2147483648)b(0,-2147483648)\n",
+      "krc": "[-2147483648,0]<0,-2147483648,0>a<-2147483648,-2147483648,0>b\n",
+      "yrc": "[-2147483648,0](-2147483648,-2147483648,0)a(0,-2147483648,0)b\n"
+    },
+    {
+      "start": -100,
+      "end": 200,
+      "syllable": {
+        "type": "SyllableInfo",
+        "text": "a",
+        "startTime": -100,
+        "endTime": 200,
+        "duration": 300,
+        "subItems": null,
+        "pronunciations": [],
+        "groupPronunciations": null
+      },
+      "group": {
+        "type": "FullSyllableInfo",
+        "text": "a",
+        "startTime": -100,
+        "endTime": 200,
+        "duration": 300,
+        "subItems": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": -100,
+            "endTime": 200,
+            "duration": 300,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "pronunciations": [],
+        "groupPronunciations": []
+      },
+      "plain": {
+        "type": "LineInfo",
+        "text": "main",
+        "startTime": -100,
+        "endTime": 200,
+        "duration": 300,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "main (sub)",
+        "startTimeWithSubLine": -100,
+        "endTimeWithSubLine": 200,
+        "durationWithSubLine": 300,
+        "subLine": {
+          "type": "LineInfo",
+          "text": "sub",
+          "startTime": 0,
+          "endTime": 100,
+          "duration": 100,
+          "alignment": {
+            "name": "Unspecified",
+            "rawValue": 0
+          },
+          "fullText": "sub",
+          "startTimeWithSubLine": 0,
+          "endTimeWithSubLine": 100,
+          "durationWithSubLine": 100,
+          "subLine": null,
+          "syllables": null,
+          "isSyllable": null,
+          "chineseTranslation": null,
+          "translations": null,
+          "pronunciations": null,
+          "pronunciation": null,
+          "pronunciationOverride": null,
+          "pronunciationLanguage": null,
+          "unassignedPronunciations": null
+        },
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "syllableLine": {
+        "type": "SyllableLineInfo",
+        "text": "ab",
+        "startTime": -100,
+        "endTime": -100,
+        "duration": 0,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "ab",
+        "startTimeWithSubLine": -100,
+        "endTimeWithSubLine": -100,
+        "durationWithSubLine": 0,
+        "subLine": null,
+        "syllables": [
+          {
+            "type": "SyllableInfo",
+            "text": "a",
+            "startTime": -100,
+            "endTime": 200,
+            "duration": 300,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          },
+          {
+            "type": "SyllableInfo",
+            "text": "b",
+            "startTime": 200,
+            "endTime": -100,
+            "duration": -300,
+            "subItems": null,
+            "pronunciations": [],
+            "groupPronunciations": null
+          }
+        ],
+        "isSyllable": true,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "offsetPlus100": {
+        "type": "LineInfo",
+        "text": "offset",
+        "startTime": -200,
+        "endTime": 100,
+        "duration": 300,
+        "alignment": {
+          "name": "Unspecified",
+          "rawValue": 0
+        },
+        "fullText": "offset",
+        "startTimeWithSubLine": -200,
+        "endTimeWithSubLine": 100,
+        "durationWithSubLine": 300,
+        "subLine": null,
+        "syllables": null,
+        "isSyllable": null,
+        "chineseTranslation": null,
+        "translations": null,
+        "pronunciations": null,
+        "pronunciation": null,
+        "pronunciationOverride": null,
+        "pronunciationLanguage": null,
+        "unassignedPronunciations": null
+      },
+      "lys": "[3]a(-100,300)b(200,-300)\n",
+      "qrc": "[-100,0]a(-100,300)b(200,-300)\n",
+      "krc": "[-100,0]<0,300,0>a<300,-300,0>b\n",
+      "yrc": "[-100,0](-100,300,0)a(200,-300,0)b\n"
+    }
+  ]
+}

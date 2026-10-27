@@ -1,0 +1,27 @@
+[
+  {
+    "plaintext": "﻿﻿North﻿",
+    "base64": "a3JjMTjbGsglzY+aqsvDpoTg7l1AD4l+GQ==",
+    "expected": "﻿North﻿"
+  },
+  {
+    "plaintext": "﻿North﻿",
+    "base64": "a3JjMTjbGsgljSs5AH/31hMpb0AgQb8=",
+    "expected": "North﻿"
+  },
+  {
+    "plaintext": "North﻿",
+    "base64": "a3JjMTjbkrxxGL0/7k0OLd/Bahw=",
+    "expected": "North﻿"
+  },
+  {
+    "plaintext": "﻿",
+    "base64": "a3JjMTjbGsglDXRCVDRb",
+    "expected": ""
+  },
+  {
+    "plaintext": "",
+    "base64": "a3JjMTjbYndeMnRG",
+    "expected": ""
+  }
+]

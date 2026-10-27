@@ -1,0 +1,1 @@
+{"message":{"body":{"macro_calls":{"track.richsync.get":{"message":{"header":{"status_code":200},"body":{"richsync":{"richsync_body":"[{\"ts\":1,\"te\":2,\"l\":[]}]"}}}}}}}}

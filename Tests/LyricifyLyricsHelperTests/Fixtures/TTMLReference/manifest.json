@@ -1,0 +1,105 @@
+{
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "cases": [
+    {
+      "id": "shared-group-languages",
+      "input": "Inputs/shared-group-languages.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "pronunciation-reversed-fallback",
+      "input": "Inputs/pronunciation-reversed-fallback.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "pronunciation-intervals",
+      "input": "Inputs/pronunciation-intervals.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "background-identities",
+      "input": "Inputs/background-identities.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "background-ordinal",
+      "input": "Inputs/background-ordinal.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "background-ambiguous-fallback",
+      "input": "Inputs/background-ambiguous-fallback.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "pronunciation-whitespace-comments",
+      "input": "Inputs/pronunciation-whitespace-comments.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "duplicate-language-case",
+      "input": "Inputs/duplicate-language-case.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "agent-playback-order",
+      "input": "Inputs/agent-playback-order.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "strict-source-clock",
+      "input": "Inputs/strict-source-clock.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "metadata-attribute-order",
+      "input": "Inputs/metadata-attribute-order.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "replacement-subtitle-pronunciation",
+      "input": "Inputs/replacement-subtitle-pronunciation.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "non-tt-root",
+      "input": "Inputs/non-tt-root.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "unicode-distinct-keys",
+      "input": "Inputs/unicode-distinct-keys.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "unicode-distinct-paragraphs",
+      "input": "Inputs/unicode-distinct-paragraphs.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "unicode-distinct-backgrounds",
+      "input": "Inputs/unicode-distinct-backgrounds.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "duplicate-pronunciation-line-key",
+      "input": "Inputs/duplicate-pronunciation-line-key.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "pronunciation-text-language",
+      "input": "Inputs/pronunciation-text-language.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "translation-distinct-unicode-key",
+      "input": "Inputs/translation-distinct-unicode-key.ttml",
+      "rawType": "Ttml"
+    },
+    {
+      "id": "agent-distinct-unicode-id",
+      "input": "Inputs/agent-distinct-unicode-id.ttml",
+      "rawType": "Ttml"
+    }
+  ]
+}

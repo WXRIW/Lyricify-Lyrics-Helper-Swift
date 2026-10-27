@@ -1,0 +1,4 @@
+[ti:Synthetic]
+[offset:500]
+[00:01.000]North star
+[00:03.25]Next

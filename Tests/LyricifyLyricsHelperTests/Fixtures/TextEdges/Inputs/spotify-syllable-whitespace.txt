@@ -1,0 +1,1 @@
+{"lyrics":{"syncType":"SYLLABLE_SYNCED","lines":[{"words":"North","syllables":[{"startTimeMs":" +1 ","endTimeMs":" 2 ","numChars":" 2 "}]}]}}

@@ -1,0 +1,1 @@
+{"lyrics":{"syncType":"OTHER","lines":[{"startTimeMs":"1","words":"North"}]}}

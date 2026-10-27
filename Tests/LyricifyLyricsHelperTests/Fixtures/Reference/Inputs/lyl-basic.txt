@@ -1,0 +1,5 @@
+[type:LyricifyLines]
+[ti:Synthetic]
+[ar:Test Author]
+[1000,2000]North star
+[3000,3400]Next

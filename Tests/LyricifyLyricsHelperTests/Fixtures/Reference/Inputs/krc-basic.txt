@@ -1,0 +1,4 @@
+[ti:Synthetic]
+[hash:synthetic]
+[1000,1000]<0,400,0>North <400,600,0>star
+[3000,400]<0,400,0>Next

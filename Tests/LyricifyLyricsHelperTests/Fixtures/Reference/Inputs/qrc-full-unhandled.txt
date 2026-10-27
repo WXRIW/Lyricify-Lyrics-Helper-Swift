@@ -1,0 +1,1 @@
+<?xml version="1.0"?><QrcInfos><LyricInfo><Lyric_1 LyricContent="[1000,1000]North(1000,1000)" /></LyricInfo></QrcInfos>

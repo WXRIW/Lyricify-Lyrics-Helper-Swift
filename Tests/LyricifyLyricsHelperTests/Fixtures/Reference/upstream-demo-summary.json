@@ -1,0 +1,238 @@
+{
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "environment": {
+    "culture": "Invariant",
+    "runtime": ".NET 8.0.11",
+    "os": "Darwin 24.5.0 Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132",
+    "architecture": "Arm64",
+    "newLine": "\n",
+    "targetFramework": "net8.0",
+    "network": "rejected"
+  },
+  "publication": "Only hashes, types and counts; lyrics/model text stays in ignored local .work.",
+  "cases": [
+    {
+      "id": "AppleSyllableDemo",
+      "rawType": "AppleJson",
+      "inputSHA256": "3a14e3e2e11d92437c1ba8834975b83985bcd496ef8e65e1439522325fff4ac0",
+      "inputBytes": 34639,
+      "parseStatus": "value",
+      "parseReturnedNull": true,
+      "lineCount": 0,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "KrcDemo",
+      "rawType": "Krc",
+      "inputSHA256": "6c75e708aed5ec2b8c978a947a425ff8394a091d273cac7f43dfb61d5dd6e06f",
+      "inputBytes": 17711,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 98,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "LrcDemo",
+      "rawType": "Lrc",
+      "inputSHA256": "62f70b7da72e6661b8c1795996f07f912c0a802f992fec073311fcbfee5dd1b9",
+      "inputBytes": 3802,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 100,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "LsMixQrcDemo",
+      "rawType": "LyricifySyllable",
+      "inputSHA256": "e448bf60ce2cc8f41141c3ca692c90d32e0620edfe6ce458882d04642bda709b",
+      "inputBytes": 4634,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 32,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "LyricifyLinesDemo",
+      "rawType": "LyricifyLines",
+      "inputSHA256": "dd2f5788eca622a6ee4864dfa8c558d18a41f3a9530e6744a6607b33b9e4a7f8",
+      "inputBytes": 2980,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 53,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "LyricifySyllableDemo",
+      "rawType": "LyricifySyllable",
+      "inputSHA256": "0247bf618f9ad37aae78cf9cbec2508eaa04e57c6abcf80b20db20ed05b9cd1b",
+      "inputBytes": 6751,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 54,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "MusixmatchDemo",
+      "rawType": "Musixmatch",
+      "inputSHA256": "78fcaa9e37991c3eda29b0330d23da40569f7395b58a03c1a3db4cb0bd7b1f19",
+      "inputBytes": 37875,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 28,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "QrcDemo",
+      "rawType": "Qrc",
+      "inputSHA256": "82f771f593148fdf59a95dc7bddfef66a1140a72f18f82e0b03833908c73b5a9",
+      "inputBytes": 5539,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 39,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "SpotifyDemo",
+      "rawType": "Spotify",
+      "inputSHA256": "ad02b2099c290b46e6fcce94317faf641a13a0d23f1e62a62b4a267a11b3f58d",
+      "inputBytes": 2914,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 25,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "SpotifySyllableDemo",
+      "rawType": "Spotify",
+      "inputSHA256": "f33d99380b391aa5d0a1b6d9588c3e9076a5a006159b0546e11b6cfc5f22ee1a",
+      "inputBytes": 56100,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 129,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "SpotifyUnsyncedDemo",
+      "rawType": "Spotify",
+      "inputSHA256": "639122aa6188cd03f6f04de9214bb7fb482a04449c599584d70ad029630e7911",
+      "inputBytes": 3285,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 27,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    },
+    {
+      "id": "YrcDemo",
+      "rawType": "Yrc",
+      "inputSHA256": "0e0193774ec8fa672c1d6fe47d67fea368b4836ec877a332884096504ff9ec54",
+      "inputBytes": 13128,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 102,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    }
+  ],
+  "derivedCases": [
+    {
+      "id": "AppleSyllableDemo.embeddedTTML",
+      "extraction": "data[0].attributes.ttml",
+      "inputSHA256": "da3073e9ef5c7f13c29f6b028ea0b6e0882b40ab5d53cecb0bb0b56d2d8597e9",
+      "inputBytes": 31752,
+      "parseStatus": "value",
+      "parseReturnedNull": false,
+      "lineCount": 69,
+      "generatorStatuses": {
+        "LyricifySyllable": "value",
+        "LyricifyLines": "value",
+        "Lrc": "value",
+        "Qrc": "value",
+        "Krc": "value",
+        "Yrc": "value"
+      }
+    }
+  ]
+}

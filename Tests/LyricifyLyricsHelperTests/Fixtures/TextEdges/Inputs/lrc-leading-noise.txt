@@ -1,0 +1,2 @@
+ignored [00:01]North
+text [00:02]Star

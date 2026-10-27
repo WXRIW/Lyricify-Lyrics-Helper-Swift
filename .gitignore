@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.xcresult/
+Tests/ReferenceTools/.work/
+**/bin/
+**/obj/

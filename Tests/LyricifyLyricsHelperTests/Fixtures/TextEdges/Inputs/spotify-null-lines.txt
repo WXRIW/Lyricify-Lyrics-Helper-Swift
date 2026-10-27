@@ -1,0 +1,1 @@
+{"lyrics":{"syncType":"LINE_SYNCED","lines":null}}

@@ -1,0 +1,5 @@
+[type:LyricifySyllable]
+[ti:Synthetic]
+[4]North (1000,400)star(1400,600)
+[7]Echo(1100,500)
+[4]Next(3000,400)

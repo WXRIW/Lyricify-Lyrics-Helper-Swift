@@ -1,0 +1,9685 @@
+{
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "culture": "Invariant",
+  "runtime": ".NET 8.0.11",
+  "names": [
+    {
+      "first": null,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "north  star",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (Deluxe)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star [Explicit]",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (feat. A)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (with B)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (Live)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star - Acoustic Version",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (Acoustic)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (Special Edition)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Star (Bonus Track)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Stars",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "North Spar",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "East Field",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "甲乙",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "甲丙",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "甲乙丙丁",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "甲乙丙戊",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "音樂",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "音乐",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "é😀",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "é😀",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "Test’Name",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": "Test'Name",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "north  star",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (Deluxe)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star [Explicit]",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (feat. A)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (with B)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (Live)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star - Acoustic Version",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (Acoustic)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (Special Edition)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Star (Bonus Track)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Stars",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "North Spar",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "East Field",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "甲乙",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "甲丙",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "甲乙丙丁",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "甲乙丙戊",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "音樂",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "音乐",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "é😀",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "é😀",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "Test’Name",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "",
+      "second": "Test'Name",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "north  star",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (Deluxe)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star [Explicit]",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (feat. A)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (with B)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (Live)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star - Acoustic Version",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (Acoustic)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (Special Edition)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Star (Bonus Track)",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Stars",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "North Spar",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "East Field",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "甲乙",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "甲丙",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "甲乙丙丁",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "甲乙丙戊",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "音樂",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "音乐",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "é😀",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "é😀",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "Test’Name",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "  ",
+      "second": "Test'Name",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "North Star",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star",
+      "second": "north  star",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (Deluxe)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Star [Explicit]",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (feat. A)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (with B)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (Live)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (Acoustic)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (Special Edition)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Star (Bonus Track)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Stars",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star",
+      "second": "North Spar",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "North Star",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "north  star",
+      "second": "north  star",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (Deluxe)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Star [Explicit]",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (feat. A)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (with B)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (Live)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "north  star",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (Acoustic)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (Special Edition)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Star (Bonus Track)",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Stars",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "north  star",
+      "second": "North Spar",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "north  star",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "north  star",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (Deluxe)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star [Explicit]",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (feat. A)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (with B)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (Live)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (Acoustic)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (Special Edition)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Star (Bonus Track)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Stars",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Deluxe)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (Deluxe)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star [Explicit]",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (feat. A)",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (with B)",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (Live)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star - Acoustic Version",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (Acoustic)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (Special Edition)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Star (Bonus Track)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star [Explicit]",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (Deluxe)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star [Explicit]",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (feat. A)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (with B)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (Live)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star - Acoustic Version",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (Acoustic)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (Special Edition)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Star (Bonus Track)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (feat. A)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (Deluxe)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star [Explicit]",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (feat. A)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (with B)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (Live)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (Acoustic)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Star (Bonus Track)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Stars",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (with B)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "north  star",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (Deluxe)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star [Explicit]",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (feat. A)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (with B)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (Live)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (Acoustic)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Stars",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "North Spar",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Live)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star [Explicit]",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (feat. A)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star - Acoustic Version",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (Acoustic)",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Star (Bonus Track)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star - Acoustic Version",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "north  star",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (Deluxe)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star [Explicit]",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (feat. A)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (with B)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (Live)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star - Acoustic Version",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (Acoustic)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (Special Edition)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Star (Bonus Track)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Acoustic)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (Deluxe)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star [Explicit]",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (feat. A)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (Acoustic)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (Special Edition)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Star (Bonus Track)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Special Edition)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (Deluxe)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star [Explicit]",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (feat. A)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (with B)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star - Acoustic Version",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (Acoustic)",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (Special Edition)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Star (Bonus Track)",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Star (Bonus Track)",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Stars",
+      "second": "north  star",
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (Deluxe)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (with B)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (Live)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "North Stars",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Stars",
+      "second": "North Spar",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Stars",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Stars",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Spar",
+      "second": "north  star",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (Live)",
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "North Stars",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "North Spar",
+      "second": "North Spar",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "North Spar",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "North Spar",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "East Field",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "East Field",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "East Field",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "甲乙",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "甲乙",
+      "second": "甲丙",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "甲乙",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "甲乙",
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": "甲丙",
+      "second": "甲丙",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "甲丙",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲丙",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "甲乙丙丁",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "甲乙丙戊",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙丁",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "甲乙丙丁",
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "甲乙丙戊",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "甲乙丙戊",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "音樂",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "音樂",
+      "second": "音乐",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "音樂",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音樂",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "音樂",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "音乐",
+      "second": "音乐",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "音乐",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "音乐",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "é😀",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "é😀",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "é😀",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "é😀",
+      "second": "Test’Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "é😀",
+      "second": "Test'Name",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test’Name",
+      "second": "Test’Name",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "Test’Name",
+      "second": "Test'Name",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "Test'Name",
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "  ",
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "north  star",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (Deluxe)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star [Explicit]",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (feat. A)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (with B)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (Live)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star - Acoustic Version",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (Acoustic)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (Special Edition)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Star (Bonus Track)",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Stars",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "North Spar",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "East Field",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "甲乙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "甲丙",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "甲乙丙丁",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "甲乙丙戊",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "音樂",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "音乐",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "é😀",
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": "Test'Name",
+      "second": "Test’Name",
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": "Test'Name",
+      "second": "Test'Name",
+      "match": 0,
+      "score": 7
+    }
+  ],
+  "artists": [
+    {
+      "first": null,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "Various"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "群星"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "周杰倫"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "周杰伦"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A long name"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": [
+        " A "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "Various"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "群星"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "周杰倫"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "周杰伦"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A long name"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [],
+      "second": [
+        " A "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " "
+      ],
+      "second": [
+        " A "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "a",
+        "B"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "Various"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "群星"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰倫"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "周杰伦"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A",
+        "A"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": [
+        "A long name"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": [
+        "A long",
+        "B"
+      ],
+      "second": [
+        " A "
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        " "
+      ],
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "a",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A",
+        "B",
+        "C"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "Various"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "群星"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "周杰倫"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "周杰伦"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A",
+        "A"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A long name"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        "A long",
+        "B"
+      ],
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": [
+        " A "
+      ],
+      "second": [
+        " A "
+      ],
+      "match": 0,
+      "score": 7
+    }
+  ],
+  "durations": [
+    {
+      "first": null,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 100000,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 100001,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 100299,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 100300,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 100699,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 100700,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 101499,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 101500,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 103499,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": 103500,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": null,
+      "second": -100000,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 100000,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 100001,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 100299,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 100300,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 100699,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 100700,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 101499,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 101500,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 103499,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": 103500,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 0,
+      "second": -100000,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100000,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100000,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100000,
+      "second": 100000,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 100000,
+      "second": 100001,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100000,
+      "second": 100299,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100000,
+      "second": 100300,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100000,
+      "second": 100699,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100000,
+      "second": 100700,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100000,
+      "second": 101499,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100000,
+      "second": 101500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100000,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100000,
+      "second": 103500,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 100000,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 100001,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100001,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100001,
+      "second": 100000,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100001,
+      "second": 100001,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 100001,
+      "second": 100299,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100001,
+      "second": 100300,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100001,
+      "second": 100699,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100001,
+      "second": 100700,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100001,
+      "second": 101499,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100001,
+      "second": 101500,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100001,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100001,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100001,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 100299,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100299,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100299,
+      "second": 100000,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100299,
+      "second": 100001,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100299,
+      "second": 100299,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 100299,
+      "second": 100300,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100299,
+      "second": 100699,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100299,
+      "second": 100700,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100299,
+      "second": 101499,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100299,
+      "second": 101500,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100299,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100299,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100299,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 100300,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100300,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100300,
+      "second": 100000,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100300,
+      "second": 100001,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100300,
+      "second": 100299,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100300,
+      "second": 100300,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 100300,
+      "second": 100699,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100300,
+      "second": 100700,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100300,
+      "second": 101499,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100300,
+      "second": 101500,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100300,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100300,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100300,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 100699,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100699,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100699,
+      "second": 100000,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100699,
+      "second": 100001,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100699,
+      "second": 100299,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100699,
+      "second": 100300,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100699,
+      "second": 100699,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 100699,
+      "second": 100700,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100699,
+      "second": 101499,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100699,
+      "second": 101500,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100699,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100699,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100699,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 100700,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100700,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 100700,
+      "second": 100000,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100700,
+      "second": 100001,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100700,
+      "second": 100299,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100700,
+      "second": 100300,
+      "match": 2,
+      "score": 5
+    },
+    {
+      "first": 100700,
+      "second": 100699,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 100700,
+      "second": 100700,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 100700,
+      "second": 101499,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100700,
+      "second": 101500,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 100700,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100700,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 100700,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 101499,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 101499,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 101499,
+      "second": 100000,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101499,
+      "second": 100001,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101499,
+      "second": 100299,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101499,
+      "second": 100300,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101499,
+      "second": 100699,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101499,
+      "second": 100700,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101499,
+      "second": 101499,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 101499,
+      "second": 101500,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 101499,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 101499,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 101499,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 101500,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 101500,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 101500,
+      "second": 100000,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 101500,
+      "second": 100001,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101500,
+      "second": 100299,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101500,
+      "second": 100300,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101500,
+      "second": 100699,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101500,
+      "second": 100700,
+      "match": 3,
+      "score": 4
+    },
+    {
+      "first": 101500,
+      "second": 101499,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 101500,
+      "second": 101500,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 101500,
+      "second": 103499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 101500,
+      "second": 103500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 101500,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 103499,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 103499,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 103499,
+      "second": 100000,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 100001,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 100299,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 100300,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 100699,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 100700,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 101499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 101500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103499,
+      "second": 103499,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 103499,
+      "second": 103500,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 103499,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 103500,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 103500,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": 103500,
+      "second": 100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": 103500,
+      "second": 100001,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 100299,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 100300,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 100699,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 100700,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 101499,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 101500,
+      "match": 4,
+      "score": 2
+    },
+    {
+      "first": 103500,
+      "second": 103499,
+      "match": 1,
+      "score": 6
+    },
+    {
+      "first": 103500,
+      "second": 103500,
+      "match": 0,
+      "score": 7
+    },
+    {
+      "first": 103500,
+      "second": -100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": null,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 0,
+      "match": null,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 100000,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 100001,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 100299,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 100300,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 100699,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 100700,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 101499,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 101500,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 103499,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": 103500,
+      "match": -1,
+      "score": 0
+    },
+    {
+      "first": -100000,
+      "second": -100000,
+      "match": 0,
+      "score": 7
+    }
+  ],
+  "track": {
+    "Title": "North Star",
+    "Artist": "A, B",
+    "Artists": [
+      "A",
+      "B"
+    ],
+    "Album": "Field",
+    "AlbumArtist": "A, B",
+    "AlbumArtists": [
+      "A",
+      "B"
+    ],
+    "DurationMs": 100000,
+    "Isrc": null,
+    "Language": null
+  },
+  "tracks": [
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 99
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 95
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 99
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 90
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 99
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 99
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 90
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 95
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 90
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 95
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 90
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 99
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 99
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 90
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 95
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 30
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 90
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 30
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 30
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 30
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 70
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "North Star",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 90
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 100
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 90
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 90
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 90
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 90
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 95
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 95
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 99
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 95
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 30
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 30
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 30
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 70
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 10
+    },
+    {
+      "title": "North Star (Live)",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 95
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 90
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 90
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 90
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 70
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "A"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": null,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 0,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 100000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 102000,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Field",
+      "durationMs": 200000,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": null,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 0,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 100000,
+      "match": 30
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 102000,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "",
+      "durationMs": 200000,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": null,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 0,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 100000,
+      "match": 10
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 102000,
+      "match": -1
+    },
+    {
+      "title": "East Field",
+      "artists": [
+        "Z"
+      ],
+      "album": "Other",
+      "durationMs": 200000,
+      "match": -1
+    }
+  ],
+  "aliases": [
+    {
+      "input": "Jay Chou",
+      "output": "周杰倫"
+    },
+    {
+      "input": "jay chou",
+      "output": "jay chou"
+    },
+    {
+      "input": " A ",
+      "output": " A "
+    },
+    {
+      "input": "  ",
+      "output": ""
+    },
+    {
+      "input": "Yorushika",
+      "output": "Yorushika"
+    },
+    {
+      "input": "Aimer",
+      "output": "Aimer"
+    },
+    {
+      "input": "Yo-Yo Ma",
+      "output": "馬友友"
+    }
+  ],
+  "artistAliasCount": 2077
+}

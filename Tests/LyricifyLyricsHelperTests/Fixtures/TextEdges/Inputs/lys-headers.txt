@@ -1,0 +1,6 @@
+[ar:A]
+[ar:B]
+[length: 42 ]
+[length:bad]
+[offset: +10 ]
+[4]North(1000,500) Star(1500,500)

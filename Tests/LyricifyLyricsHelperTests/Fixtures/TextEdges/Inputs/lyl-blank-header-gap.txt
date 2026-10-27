@@ -1,0 +1,4 @@
+[ar:A]
+
+[ti:North]
+[1000,2000]North

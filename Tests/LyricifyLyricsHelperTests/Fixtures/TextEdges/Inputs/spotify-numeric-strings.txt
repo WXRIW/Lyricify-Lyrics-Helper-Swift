@@ -1,0 +1,1 @@
+{"lyrics":{"syncType":"LINE_SYNCED","lines":[{"startTimeMs":12,"endTimeMs":20,"words":123}]}}

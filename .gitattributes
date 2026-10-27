@@ -1,0 +1,5 @@
+* text=auto
+Tests/**/Fixtures/** -text
+*.swift text eol=lf
+*.py text eol=lf
+*.md text eol=lf

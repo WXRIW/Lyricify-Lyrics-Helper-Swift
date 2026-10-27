@@ -1,0 +1,11 @@
+{
+  "source": "Synthetic vectors produced by the C# helper DES/key schedule and .NET ZLibStream; same bytes as the iOS Core reference tests.",
+  "plaintext": "[1000,2000]Interop(1000,2000)",
+  "files": {
+    "SyntheticEncryptedQRC.txt": "9c2a433b225efb2ecf38b7534f6aa851d87a66b9457e29667b352da123542e24",
+    "SyntheticEncryptedKRC.krc": "847bd9ac91febf44b4d60aa0f13c031e67d1078cc0d89dee9b65e0543f3e8c78",
+    "Expanded4096.zlib": "fda4111fabe7c717caffa962c79225d291b3e187b56cb1acb2e8b1c0b5ca1d9b",
+    "KRCBOMCases.json": "ecd216e1de0582c6d30b939e6eaa766f284326f8579c0333dcc3d63ae519e72b"
+  },
+  "KRCBOMCases": "Self-authored text, Python zlib + upstream XOR key. Missing-BOM preservation is an intentional Swift extension, not a C# oracle."
+}

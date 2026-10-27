@@ -1,0 +1,1 @@
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:itunes="http://music.apple.com/lyric-ttml-internal"><body><div><p begin="1s" end="2s"><span begin="1s" end="2s"> é😀 &amp; 甲　乙 </span></p></div></body></tt>
