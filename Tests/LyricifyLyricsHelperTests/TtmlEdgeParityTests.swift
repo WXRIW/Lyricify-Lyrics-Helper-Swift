@@ -43,4 +43,20 @@ final class TtmlEdgeParityTests: XCTestCase {
             XCTAssertEqual(TtmlParser.parse(nested(depth: 128), parsePronunciations: parsePronunciations).lines?.map(\.text), ["x"])
         }
     }
+    func testSubtitleBackgroundRequiresAnOriginalSubline() throws {
+        for subtitle in ["Main (Backing)", "Main（Backing）", "(Backing)", "（Backing）"] {
+            for hasBackground in [false, true] {
+                let background = hasBackground ? "<span ttm:role='x-bg'><span begin='1s' end='2s'>(Backing)</span></span>" : ""
+                let xml = """
+                <tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:i="http://music.apple.com/lyric-ttml-internal"><head><metadata><i:translations><i:translation type="subtitle" xml:lang="en"><i:text for="L">\(subtitle)</i:text></i:translation></i:translations></metadata></head><body><p i:key="L"><span begin="1s" end="2s">Lead</span>\(background)</p></body></tt>
+                """
+                for pronunciations in [false, true] {
+                    let line = try XCTUnwrap(TtmlParser.parse(xml, parsePronunciations: pronunciations).lines?.first)
+                    XCTAssertEqual(line.translations["en"], subtitle.hasPrefix("Main") ? "Main" : nil)
+                    XCTAssertEqual(line.subLine?.translations["en"], hasBackground ? "Backing" : nil)
+                }
+            }
+        }
+    }
+
 }

@@ -3,9 +3,7 @@ import Foundation
 import FoundationXML
 #endif
 
-/// The canonical upstream TTML view. This parser retains the C# model's line
-/// order and text policy; use the separate source parser for lossless display
-/// extensions such as independently timed pronunciation tracks.
+/// Swift adaptation of the upstream TTML parser and its pronunciation support.
 public enum TtmlParser {
     static let ttmlNS = "http://www.w3.org/ns/ttml"
     static let metadataNS = "http://www.w3.org/ns/ttml#metadata"
@@ -23,37 +21,14 @@ public enum TtmlParser {
             return emptyData
         }
         return project(document, useEmbeddedSimplifiedChineseLyrics: useEmbeddedSimplifiedChineseLyrics,
-                       parsePronunciations: parsePronunciations, diagnostic: { diagnostic?($0.message) })
-    }
-    /// Both projections consume this single XML decode. The display projection
-    /// keeps its established input limits; canonical limits are reported without
-    /// discarding otherwise valid source data.
-    static func readForDetailedProjection(_ input: String) throws -> (root: CanonicalTTMLNode, canonicalFailure: LyricsParseDiagnostic?) {
-        guard input.utf8.count <= 8 * 1024 * 1024 else { throw LyricsDecodingError.tooLarge }
-        let text = input.trimmingCharacters(in: .whitespacesAndNewlines.union(CharacterSet(charactersIn: "\u{feff}")))
-        guard !text.isEmpty else { throw LyricsDecodingError.emptyLyrics }
-        guard !text.localizedCaseInsensitiveContains("<!DOCTYPE"), !text.localizedCaseInsensitiveContains("<!ENTITY") else { throw LyricsDecodingError.invalidFormat("XML entities") }
-        let reader = CanonicalTTMLReader()
-        guard let root = reader.read(text, forSourceProjection: true) else { throw LyricsDecodingError.invalidFormat("XML") }
-        var failure = reader.canonicalFailure
-        if input.utf16.count > 4 * 1024 * 1024 {
-            failure = .init(code: .resourceLimit, message: "TTML pronunciation parsing failed: TTML exceeds the supported character limit.", severity: .error)
-        } else if text.hasPrefix("<?xml"), input != text {
-            // XML declarations may follow a BOM, but not leading whitespace.
-            let leading = input.drop(while: { $0 == "\u{feff}" })
-            if !leading.hasPrefix("<?xml") {
-                failure = .init(code: .invalidXML, message: "TTML pronunciation parsing failed: The XML declaration must be the first node.", severity: .error)
-            }
-        }
-        return (root, failure)
+                       parsePronunciations: parsePronunciations, diagnostic: diagnostic)
     }
     static func project(_ document: CanonicalTTMLNode, useEmbeddedSimplifiedChineseLyrics: Bool = true,
-                        parsePronunciations: Bool = true, canonicalFailure: LyricsParseDiagnostic? = nil,
-                        diagnostic: ((LyricsParseDiagnostic) -> Void)? = nil) -> LyricsData {
-        if let canonicalFailure { diagnostic?(canonicalFailure); return emptyData }
+                        parsePronunciations: Bool = true,
+                        diagnostic: ((String) -> Void)? = nil) -> LyricsData {
         let nativePronunciation = parsePronunciations && document.isElement("tt", namespace: ttmlNS)
         if parsePronunciations && !nativePronunciation {
-            diagnostic?(.init(code: .nonTTMLRoot, message: "Pronunciation metadata was skipped because the root is not a TTML tt element.", elementName: document.expandedName))
+            diagnostic?("Pronunciation metadata was skipped because the root is not a TTML tt element.")
         }
         var context = parseCore(document, useEmbeddedSimplifiedChineseLyrics: useEmbeddedSimplifiedChineseLyrics, pronunciation: nativePronunciation)
         if nativePronunciation { attachPronunciations(document, context: &context, diagnostic: diagnostic) }
@@ -400,42 +375,19 @@ final class CanonicalTTMLNode {
     var ancestorsAndSelf: [CanonicalTTMLNode] { [self] + (parent?.ancestorsAndSelf ?? []) }
     var ownText: String { content.compactMap { switch $0 { case .text(let value), .cdata(let value): return value; default: return nil } }.joined() }
     var value: String { content.map { switch $0 { case .text(let text), .cdata(let text): return text; case .element(let node): return node.value; case .other: return "" } }.joined() }
-    func sourceNode() -> LyricsXMLNode {
-        let node = LyricsXMLNode(name: qualifiedName, attributes: Dictionary(uniqueKeysWithValues: attributes.map { ($0.qualifiedName, $0.value) }))
-        for item in content {
-            switch item {
-            case .text(let value):
-                // Source XMLParser ignores comments/PI and joins character
-                // callbacks, including text after a CDATA section.
-                if case .text(let previous)? = node.content.last { node.content[node.content.count - 1] = .text(previous + value) }
-                else { node.content.append(.text(value)) }
-            case .cdata(let value): node.content.append(.text(value))
-            case .element(let child):
-                let projected = child.sourceNode(); projected.parent = node; node.content.append(.node(projected))
-            case .other: continue
-            }
-        }
-        return node
-    }
 
 }
 
 private final class CanonicalTTMLReader: NSObject, XMLParserDelegate {
     var failure: String?
-    var canonicalFailure: LyricsParseDiagnostic?
-    private var forSourceProjection = false
     private var root: CanonicalTTMLNode?
     private var current: CanonicalTTMLNode?
     private var namespaces: [[String: String]] = [["xml": TtmlParser.xmlNS]]
     private var count = 0
     private var attributeOrders: [[String]] = []
     private var elementIndex = 0
-    func read(_ text: String, forSourceProjection: Bool = false) -> CanonicalTTMLNode? {
-        self.forSourceProjection = forSourceProjection
-        if text.utf16.count > 4 * 1024 * 1024 {
-            if forSourceProjection { canonicalFailure = .init(code: .resourceLimit, message: "TTML pronunciation parsing failed: TTML exceeds the supported character limit.", severity: .error) }
-            else { failure = "TTML exceeds the supported character limit."; return nil }
-        }
+    func read(_ text: String) -> CanonicalTTMLNode? {
+        guard text.utf16.count <= 4 * 1024 * 1024 else { failure = "TTML exceeds the supported character limit."; return nil }
         guard let orders = Self.orderedAttributes(text) else { failure = "DTD and entity declarations are prohibited."; return nil }
         attributeOrders = orders
         let parser = XMLParser(data: Data(text.utf8)); parser.delegate = self; parser.shouldResolveExternalEntities = false
@@ -488,17 +440,12 @@ private final class CanonicalTTMLReader: NSObject, XMLParserDelegate {
     private func increment(_ parser: XMLParser) -> Bool {
         count += 1
         if count > 200_000 || namespaces.count > 129 {
-            if forSourceProjection {
-                canonicalFailure = .init(code: .resourceLimit, message: "TTML pronunciation parsing failed: TTML exceeds the supported node or nesting limit.", severity: .error)
-            } else { failure = "TTML exceeds the supported node or nesting limit."; parser.abortParsing(); return false }
+            failure = "TTML exceeds the supported node or nesting limit."; parser.abortParsing(); return false
         }
         return true
     }
     func parser(_ parser: XMLParser, didStartElement elementName: String, namespaceURI: String?, qualifiedName qName: String?, attributes attributeDict: [String: String]) {
         guard increment(parser) else { return }
-        if forSourceProjection && (elementIndex + 1 >= 100_000 || namespaces.count >= 128) {
-            failure = "TTML exceeds the supported source element or nesting limit."; parser.abortParsing(); return
-        }
         var scope = namespaces.last ?? [:]
         for (key, value) in attributeDict { if key == "xmlns" { scope[""] = value } else if key.hasPrefix("xmlns:") { scope[String(key.dropFirst(6))] = value } }
         namespaces.append(scope)

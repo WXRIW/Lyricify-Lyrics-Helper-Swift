@@ -68,7 +68,6 @@ final class ReferenceParityTests: XCTestCase {
         let xml = "<!DOCTYPE tt [<!ENTITY e 'expanded'>]><tt xmlns='http://www.w3.org/ns/ttml'><body><div><p begin='1s'>&e;</p></div></body></tt>"
         XCTAssertEqual(TtmlParser.parse(xml).lines, [])
         XCTAssertEqual(TtmlParser.parse(xml, parsePronunciations: false).lines, [])
-        XCTAssertThrowsError(try SourceTTMLParser.parse(xml))
     }
     private func assertJSON(_ actual: Any, _ expected: Any, _ context: String, file: StaticString = #filePath, line: UInt = #line) {
         if let difference = ReferenceDTO.difference(actual, expected, path: context) { XCTFail(difference, file: file, line: line) }

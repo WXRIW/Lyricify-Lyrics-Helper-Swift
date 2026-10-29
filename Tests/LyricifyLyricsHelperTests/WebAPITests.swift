@@ -160,7 +160,7 @@ final class WebAPITests: XCTestCase {
         let raw = "  <tt begin=\"1\" end=\"2\">源</tt>  "
         let container: JSONValue = ["data": [["relationships": ["lyrics": ["data": [["attributes": ["ttml": .string(raw), "extra": true]]]]]]]]
         let mock = WebQueueTransport([HTTPResponse(data: try container.encoded())])
-        let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic-user", accessToken: try jwt(), storefrontPolicy: .requireAuthenticated)
+        let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic-user", accessToken: try jwt())
         try await api.setStorefrontCache("cn", language: "zh-Hans-CN")
         let text = try await api.getTTML(songID: "1", locale: "en-GB")
         XCTAssertEqual(text, raw)
@@ -187,7 +187,7 @@ final class WebAPITests: XCTestCase {
     func testAppleWebTokenExtractionAndStorefrontInitialization() async throws {
         let token = try jwt()
         let mock = WebQueueTransport([response("<script src=\"/assets/index-test.js\"></script>"), response("let token = '\(token)';"), response(#"{"data":[{"id":"jp","type":"storefronts","attributes":{"defaultLanguageTag":"ja-JP"}}]}"#), response(#"{"results":{"songs":{"data":[]}}}"#)])
-        let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic-user", storefrontPolicy: .requireAuthenticated)
+        let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic-user")
         _ = try await api.search(keyword: "Song")
         let requests = await mock.snapshot()
         XCTAssertEqual(requests.count, 4)
@@ -197,7 +197,7 @@ final class WebAPITests: XCTestCase {
     }
     func testAppleAccountChangeDiscardsLateStorefront() async throws {
         let mock = WebSuspendedTransport()
-        let api = AppleMusicAPI(transport: mock, mediaUserToken: "old", accessToken: try jwt(), storefrontPolicy: .requireAuthenticated)
+        let api = AppleMusicAPI(transport: mock, mediaUserToken: "old", accessToken: try jwt())
         let pending = Task { try await api.search(keyword: "Song") }
         await mock.waitForRequest()
         await api.setMediaUserToken("new")
@@ -205,14 +205,19 @@ final class WebAPITests: XCTestCase {
         do { _ = try await pending.value; XCTFail("Late account response must be cancelled") } catch { XCTAssertTrue(error is CancellationError) }
         let storefront = await api.getStorefront(); XCTAssertEqual(storefront, "us")
     }
-    func testAppleStrictStorefrontDoesNotUseAnonymousUSFallback() async throws {
-        let api = AppleMusicAPI(transport: WebQueueTransport([]), storefrontPolicy: .requireAuthenticated)
-        do { _ = try await api.search(keyword: "Song"); XCTFail("Expected configuration error") }
-        catch { guard case .configuration = error as? WebAPIError else { return XCTFail("Unexpected \(error)") } }
+    func testAppleOriginalAnonymousAndFailedStorefrontFallback() async throws {
+        let anonymous = WebQueueTransport([response("{}")])
+        _ = try await AppleMusicAPI(transport: anonymous, accessToken: jwt()).search(keyword: "Song")
+        let anonymousRequests = await anonymous.snapshot()
+        XCTAssertEqual(anonymousRequests.map { $0.url?.path }, ["/v1/catalog/us/search"])
+        let failed = WebQueueTransport([response("{}", status: 403), response("{}")])
+        _ = try await AppleMusicAPI(transport: failed, mediaUserToken: "synthetic", accessToken: jwt()).search(keyword: "Song")
+        let failedRequests = await failed.snapshot()
+        XCTAssertEqual(failedRequests.map { $0.url?.path }, ["/v1/me/storefront", "/v1/catalog/us/search"])
     }
     func testAppleConcurrentRequestsShareStorefrontRefresh() async throws {
         let mock = WebFirstRequestGate()
-        let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic", accessToken: try jwt(), storefrontPolicy: .requireAuthenticated)
+        let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic", accessToken: try jwt())
         let first = Task { try await api.search(keyword: "first") }
         await mock.waitForRequest()
         let second = Task { try await api.search(keyword: "second") }
@@ -222,15 +227,6 @@ final class WebAPITests: XCTestCase {
         let requests = await mock.snapshot()
         XCTAssertEqual(requests.filter { $0.url?.path == "/v1/me/storefront" }.count, 1)
         XCTAssertEqual(requests.filter { $0.url?.path == "/v1/catalog/jp/search" }.count, 2)
-    }
-    func testStrictAppleRegionRejectsMissingTypeAndMultipleAccounts() async throws {
-        for raw in [#"{"data":[{"id":"us"}]}"#, #"{"data":[{"id":"us","type":"storefronts"},{"id":"jp","type":"storefronts"}]}"#] {
-            let mock = WebQueueTransport([response(raw)])
-            let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic", accessToken: try jwt(), storefrontPolicy: .requireAuthenticated)
-            do { _ = try await api.search(keyword: "Song"); XCTFail("Region must remain unresolved") }
-            catch { XCTAssertEqual(error as? WebAPIError, .invalidResponse("Apple storefront")) }
-            let requests = await mock.snapshot(); XCTAssertEqual(requests.count, 1)
-        }
     }
     func testMusixmatchRenewUsesNewTokenAndRelatedSearchResult() async throws {
         let mock = WebQueueTransport([response(#"{"message":{"header":{"status_code":401,"hint":"renew"}}}"#), response(#"{"message":{"header":{"status_code":200},"body":{"user_token":"new-token"}}}"#), response(#"{"message":{"header":{"status_code":200},"body":{"track_list":[{"track":{"track_id":5,"track_name":"Song","artist_name":"Artist","extra":1}}]}}}"#)])
@@ -314,21 +310,6 @@ final class WebAPITests: XCTestCase {
         let result = try await SpotifyAPI(transport: mock, accessToken: "synthetic").searchTrackCandidates(song: "Song", artist: "Artist")
         XCTAssertEqual(result.first?.durationMs, 123000); XCTAssertEqual(result.first?.raw["extra"].boolValue, true)
         let requests = await mock.snapshot(); XCTAssertEqual(requests.count, 3); XCTAssertEqual(requests[2].url?.host, "api.spotify.com")
-    }
-    func testSpotifyOAuth401RefreshesThroughHostCallback() async throws {
-        let tokens = WebTokenRecorder()
-        let mock = WebQueueTransport([response("{}", status: 401), response(#"{"lyrics":{"lines":[]}}"#)])
-        let api = SpotifyAPI(transport: mock, oauthTokenProvider: { rejected in await tokens.next(rejected) })
-        _ = try await api.getLyrics(trackID: "id")
-        let requests = await mock.snapshot(), rejections = await tokens.snapshot()
-        XCTAssertEqual(requests[1].value(forHTTPHeaderField: "Authorization"), "Bearer refreshed")
-        XCTAssertEqual(rejections.count, 2); XCTAssertNil(rejections[0]); XCTAssertEqual(rejections[1], "initial")
-    }
-    func testSpotifyOAuth403DoesNotRefreshWithoutConfiguredCookie() async throws {
-        let tokens = WebTokenRecorder(), mock = WebQueueTransport([response("{}", status: 403)])
-        let api = SpotifyAPI(transport: mock, oauthTokenProvider: { rejected in await tokens.next(rejected) })
-        do { _ = try await api.getLyrics(trackID: "id"); XCTFail("Expected 403") } catch { XCTAssertEqual(error as? WebAPIError, .httpStatus(403)) }
-        let values = await tokens.snapshot(); XCTAssertEqual(values.count, 1)
     }
     func testSpotifyWebTokenUsesBundledFallbackAndLegacy400Retry() async throws {
         let mock = WebQueueTransport([response(#"{"serverTime":1234567890}"#)] + Array(repeating: response("{}", status: 404), count: 3) + [response("{}", status: 400), response(#"{"serverTime":1234567891}"#), response(#"{"2":[1,2,3]}"#), response(#"{"accessToken":"web-token","accessTokenExpirationTimestampMs":9999999999999,"isAnonymous":false}"#), response(#"{"lyrics":{"lines":[]}}"#)])

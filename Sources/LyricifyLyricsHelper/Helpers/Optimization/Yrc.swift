@@ -13,12 +13,6 @@ public enum Yrc {
         standardize(&items, text: { $0.text }, append: { $0.text += $1 })
         line.syllables = items
     }
-    /// Standardizes raw YRC leaves before they are grouped into display words.
-    /// Times are in seconds and stay attached to each surviving leaf. Removed
-    /// spaces and punctuation never extend the preceding leaf's timing.
-    public static func standardizeYrcLyrics(_ pieces: inout [(String, TimeInterval, TimeInterval)]) {
-        standardize(&pieces, text: { $0.0 }, append: { $0.0 += $1 })
-    }
     private static func standardize<Fragment>(_ items: inout [Fragment], text: (Fragment) -> String,
                                                append: (inout Fragment, String) -> Void) {
         while items.last.map(text) == " " { items.removeLast() }

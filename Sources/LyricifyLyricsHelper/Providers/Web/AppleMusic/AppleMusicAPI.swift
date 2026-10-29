@@ -1,24 +1,19 @@
 import Foundation
 
 public actor AppleMusicAPI {
-    /// The App opts into strict account resolution; the library's default retains the upstream US fallback.
-    public enum StorefrontPolicy: Sendable { case upstreamFallback, requireAuthenticated }
-    public enum AuthorizationRetryPolicy: Sendable { case upstream, unauthorizedOrForbidden }
     private struct Token: Sendable { var value: String; var expiry: Date }
     private struct Region: Sendable { var storefront: String; var language: String }
     private let client: WebClient
     private let now: @Sendable () -> Date
-    private let storefrontPolicy: StorefrontPolicy
-    private let authorizationRetryPolicy: AuthorizationRetryPolicy
     private var mediaUserToken: String?
     private var accessToken: Token?
     private var region: Region?
     private var generation = 0
     private var tokenRefresh: (id: UUID, task: Task<Token, Error>)?
     private var regionRefresh: (id: UUID, task: Task<Region, Error>)?
-    public init(transport: any HTTPTransport = URLSessionTransport(), mediaUserToken: String? = nil, accessToken: String? = nil, storefrontPolicy: StorefrontPolicy = .upstreamFallback, authorizationRetryPolicy: AuthorizationRetryPolicy = .upstream, now: @escaping @Sendable () -> Date = { Date() }) {
+    public init(transport: any HTTPTransport = URLSessionTransport(), mediaUserToken: String? = nil, accessToken: String? = nil, now: @escaping @Sendable () -> Date = { Date() }) {
         client = WebClient(transport: transport); self.mediaUserToken = mediaUserToken
-        self.storefrontPolicy = storefrontPolicy; self.authorizationRetryPolicy = authorizationRetryPolicy; self.now = now
+        self.now = now
         if let accessToken { self.accessToken = Token(value: accessToken, expiry: Self.expiry(accessToken)) }
     }
     public func setMediaUserToken(_ value: String?) {
@@ -78,7 +73,6 @@ public actor AppleMusicAPI {
     private func resolveRegion() async throws -> Region {
         if let region { return region }
         if mediaUserToken?.isEmpty != false {
-            guard storefrontPolicy == .upstreamFallback else { throw WebAPIError.configuration("Apple Music User Token is required") }
             return Region(storefront: "us", language: "en-US")
         }
         let expected = generation
@@ -93,14 +87,12 @@ public actor AppleMusicAPI {
             if regionRefresh?.id == refresh.id { regionRefresh = nil }
             try check(expected)
             if error is CancellationError { throw error }
-            if storefrontPolicy == .upstreamFallback { let fallback = Region(storefront: "us", language: "en-US"); region = fallback; return fallback }
-            throw error
+            let fallback = Region(storefront: "us", language: "en-US"); region = fallback; return fallback
         }
     }
     private func fetchRegion() async throws -> Region {
         let json = try await authorized("https://amp-api.music.apple.com/v1/me/storefront", query: [:], locale: "en-US")
         guard let items = json["data"].arrayValue, let item = items.first,
-              storefrontPolicy != .requireAuthenticated || (items.count == 1 && item["type"].stringValue == "storefronts"),
               case .string(let id) = item["id"],
               id.utf8.count == 2, id.utf8.allSatisfy({ (97...122).contains($0) }) else { throw WebAPIError.invalidResponse("Apple storefront") }
         return Region(storefront: id, language: item["attributes"]["defaultLanguageTag"].stringValue ?? "en-US")
@@ -114,7 +106,7 @@ public actor AppleMusicAPI {
             let response = try await client.response(WebClient.request(endpoint, query: query, headers: headers), validateStatus: false)
             try check(expected)
             if (200..<300).contains(response.statusCode) { return try JSONValue.parse(response.data) }
-            let tokenRejected = response.statusCode == 401 || (response.statusCode == 403 && (authorizationRetryPolicy == .unauthorizedOrForbidden || (response.data.isEmpty && response.header("Content-Type")?.hasPrefix("application/octet-stream") == true)))
+            let tokenRejected = response.statusCode == 401 || (response.statusCode == 403 && (response.data.isEmpty && response.header("Content-Type")?.hasPrefix("application/octet-stream") == true))
             if attempt == 0, tokenRejected { token = try await self.token(rejected: token.value); try check(expected); continue }
             throw WebAPIError.httpStatus(response.statusCode)
         }

@@ -14,41 +14,38 @@ public struct SpotifyTrackCandidate: Codable, Equatable, Sendable {
 }
 
 public actor SpotifyAPI {
-    public typealias OAuthTokenProvider = @Sendable (_ rejectedToken: String?) async throws -> String
-    private struct Token: Sendable { let value: String; let expiry: Date; let oauth: Bool }
+    private struct Token: Sendable { let value: String; let expiry: Date }
     private let client: WebClient
     private let cookieClient: WebClient?
     private let now: @Sendable () -> Date
     private var spDc: String
     private var explicitToken: Token?
     private var webToken: Token?
-    private var oauthProvider: OAuthTokenProvider?
     private var generation = 0
     private var webRefresh: (id: UUID, task: Task<Token, Error>)?
     private static let userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
     private static let hashes = ["0dff51c99e552b992377a2a6f40d213dc42b62db86ca0bcf16cf3934aec1aae6", "75bbf6bfcfdf85b8fc828417bfad92b7cd66bf7f556d85670f4da8292373ebec"]
     private static let secretURLs = ["https://code.thetadev.de/ThetaDev/spotify-secrets/raw/branch/main/secrets/secretDict.json", "https://raw.githubusercontent.com/Thereallo1026/spotify-secrets/refs/heads/main/secrets/secretDict.json", "https://raw.githubusercontent.com/xyloflake/spot-secrets-go/main/secrets/secretDict.json"]
     private static let bundledSecret = #"{"59":[123,105,79,70,110,59,52,125,60,49,80,70,89,75,80,86,63,53,123,37,117,49,52,93,77,62,47,86,48,104,68,72],"60":[79,109,69,123,90,65,46,74,94,34,58,48,70,71,92,85,122,63,91,64,87,87],"61":[44,55,47,42,70,40,34,114,76,74,50,111,120,97,75,76,94,102,43,69,49,120,118,80,64,78]}"#
-    public init(transport: any HTTPTransport = URLSessionTransport(), cookieTransport: (any HTTPTransport)? = nil, spDc: String? = nil, accessToken: String? = nil, expirationTimestampMs: Int64 = 0, oauthTokenProvider: OAuthTokenProvider? = nil, now: @escaping @Sendable () -> Date = { Date() }) {
+    public init(transport: any HTTPTransport = URLSessionTransport(), cookieTransport: (any HTTPTransport)? = nil, spDc: String? = nil, accessToken: String? = nil, expirationTimestampMs: Int64 = 0, now: @escaping @Sendable () -> Date = { Date() }) {
         client = WebClient(transport: transport); self.cookieClient = cookieTransport.map { WebClient(transport: $0) }; self.now = now
-        self.spDc = Self.normalizeSpDc(spDc); self.oauthProvider = oauthTokenProvider
-        if let accessToken, !accessToken.isEmpty { explicitToken = Token(value: accessToken, expiry: expirationTimestampMs > 0 ? Date(timeIntervalSince1970: Double(expirationTimestampMs) / 1000) : .distantFuture, oauth: false) }
+        self.spDc = Self.normalizeSpDc(spDc)
+        if let accessToken, !accessToken.isEmpty { explicitToken = Token(value: accessToken, expiry: expirationTimestampMs > 0 ? Date(timeIntervalSince1970: Double(expirationTimestampMs) / 1000) : .distantFuture) }
     }
     public func setSpDc(_ value: String?) { invalidate(); spDc = Self.normalizeSpDc(value); webToken = nil }
     public func getSpDc() -> String { spDc }
     public func setAccessToken(_ value: String?, expirationTimestampMs: Int64 = 0) {
         invalidate(); webToken = nil
-        explicitToken = value.flatMap { $0.isEmpty ? nil : Token(value: $0, expiry: expirationTimestampMs > 0 ? Date(timeIntervalSince1970: Double(expirationTimestampMs) / 1000) : .distantFuture, oauth: false) }
+        explicitToken = value.flatMap { $0.isEmpty ? nil : Token(value: $0, expiry: expirationTimestampMs > 0 ? Date(timeIntervalSince1970: Double(expirationTimestampMs) / 1000) : .distantFuture) }
     }
-    public func setOAuthTokenProvider(_ provider: OAuthTokenProvider?) { invalidate(); oauthProvider = provider; webToken = nil }
     public func getAccessToken() -> String { webToken?.value ?? explicitToken?.value ?? "" }
     public func getAccessTokenExpirationTimestampMs() -> Int64 {
         guard let value = webToken ?? explicitToken, value.expiry != .distantFuture else { return 0 }
         return Int64(value.expiry.timeIntervalSince1970 * 1000)
     }
-    /// App extension for the existing REST search path, preferring its externally managed OAuth.
+    /// Exposes the original Web API search path alongside pathfinder candidates.
     public func search(query: String, limit: Int = 10) async throws -> JSONValue {
-        let data = try await authorized("https://api.spotify.com/v1/search", query: ["q": query, "type": "track", "limit": String(limit), "market": "from_token"], preferOAuth: true)
+        let data = try await authorized("https://api.spotify.com/v1/search", query: ["q": query, "type": "track", "limit": String(limit), "market": "from_token"])
         return try JSONValue.parse(data)
     }
     public func searchTrackCandidates(song: String, artist: String, limit: Int = 10) async throws -> [SpotifyTrackCandidate] {
@@ -81,18 +78,15 @@ public actor SpotifyAPI {
     }
     private func invalidate() { generation += 1; webRefresh?.task.cancel(); webRefresh = nil }
     private func check(_ expected: Int) throws { try Task.checkCancellation(); guard expected == generation else { throw CancellationError() } }
-    private func authorized(_ endpoint: String, query: [String: String], preferOAuth: Bool = false) async throws -> Data {
+    private func authorized(_ endpoint: String, query: [String: String]) async throws -> Data {
         let expected = generation
-        var token = try await token(preferOAuth: preferOAuth); try check(expected)
-        var refreshedOAuth = false, refreshedWeb = false
+        var token = try await token(); try check(expected)
+        var refreshedWeb = false
         while true {
             let request = try WebClient.request(endpoint, query: query, headers: ["Authorization": "Bearer \(token.value)", "User-Agent": Self.userAgent, "App-Platform": "WebPlayer", "Origin": "https://open.spotify.com", "Referer": "https://open.spotify.com/"])
             let response = try await client.response(request, validateStatus: false); try check(expected)
             if (200..<300).contains(response.statusCode) { return response.data }
             guard response.statusCode == 401 || response.statusCode == 403 else { throw WebAPIError.httpStatus(response.statusCode) }
-            if response.statusCode == 401, token.oauth, !refreshedOAuth {
-                refreshedOAuth = true; token = try await self.token(preferOAuth: true, rejected: token.value); try check(expected); continue
-            }
             if !spDc.isEmpty, !refreshedWeb {
                 refreshedWeb = true
                 if webToken?.value == token.value { webToken = nil }
@@ -101,20 +95,12 @@ public actor SpotifyAPI {
             throw WebAPIError.httpStatus(response.statusCode)
         }
     }
-    private func token(forceWeb: Bool = false, preferOAuth: Bool = false, rejected: String? = nil) async throws -> Token {
+    private func token(forceWeb: Bool = false) async throws -> Token {
         let expected = generation
-        if !forceWeb, !preferOAuth, let webToken, webToken.expiry.timeIntervalSince(now()) > 60 { return webToken }
-        if !forceWeb, let provider = oauthProvider {
-            do {
-                let value = try await provider(rejected); try check(expected)
-                guard !value.isEmpty else { throw WebAPIError.configuration("Spotify OAuth token is empty") }
-                return Token(value: value, expiry: .distantFuture, oauth: true)
-            } catch is CancellationError { throw CancellationError() }
-            catch { try check(expected); if spDc.isEmpty { throw error } }
-        }
+        if !forceWeb, let webToken, webToken.expiry.timeIntervalSince(now()) > 60 { return webToken }
         if !forceWeb, let explicitToken, explicitToken.expiry > now() { return explicitToken }
         if let webToken, webToken.expiry.timeIntervalSince(now()) > 60 { return webToken }
-        guard !spDc.isEmpty else { throw WebAPIError.configuration("Spotify requires OAuth, an access token or sp_dc") }
+        guard !spDc.isEmpty else { throw WebAPIError.configuration("Spotify requires an access token or sp_dc") }
         let refresh: (id: UUID, task: Task<Token, Error>)
         if let pending = webRefresh { refresh = pending }
         else { refresh = (UUID(), Task { try await self.refreshWebToken() }); webRefresh = refresh }
@@ -148,7 +134,7 @@ public actor SpotifyAPI {
             let json = try JSONValue.parse(response.data)
             guard let token = json["accessToken"].stringValue, !token.isEmpty, json["isAnonymous"].boolValue != true else { throw WebAPIError.httpStatus(401) }
             guard let milliseconds = json["accessTokenExpirationTimestampMs"].doubleValue, milliseconds.isFinite else { throw WebAPIError.invalidResponse("Spotify token expiry") }
-            return Token(value: token, expiry: Date(timeIntervalSince1970: milliseconds / 1000), oauth: false)
+            return Token(value: token, expiry: Date(timeIntervalSince1970: milliseconds / 1000))
         }
         throw WebAPIError.httpStatus(400)
     }

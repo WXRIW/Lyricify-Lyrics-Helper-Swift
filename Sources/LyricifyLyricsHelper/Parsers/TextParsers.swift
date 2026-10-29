@@ -6,7 +6,7 @@ enum ParseUtilities {
     static func int32(_ value: String) -> Int32? { Int32(trim(value)) }
     static func rows(_ input: String) -> [String] { input.replacingOccurrences(of: "\r\n", with: "\n").replacingOccurrences(of: "\r", with: "\n").components(separatedBy: "\n") }
     static func groups(_ pattern: String, _ text: String) -> [[String]] {
-        SourceLyricsParser.matches(pattern, text).map { match in (0..<match.numberOfRanges).map { SourceLyricsParser.capture(match, $0, text) } }
+        ParseUtilities.matches(pattern, text).map { match in (0..<match.numberOfRanges).map { ParseUtilities.capture(match, $0, text) } }
     }
     static func integer(_ value: String) throws -> Int {
         guard let number = int32(value) else { throw LyricsDecodingError.invalidFormat("32-bit millisecond value") }; return Int(number)
@@ -15,57 +15,25 @@ enum ParseUtilities {
         Int(Int32(truncatingIfNeeded: start) &+ Int32(truncatingIfNeeded: duration))
     }
     static func check(_ input: String) throws { guard input.utf8.count <= 8 * 1024 * 1024 else { throw LyricsDecodingError.tooLarge } }
-    static func data(type: LyricsTypes, sync: SyncTypes = .syllableSynced, rows: inout [String], krc: Bool = false, onOffset: ((Int, Int) -> Void)? = nil) -> (LyricsData, Int) {
+    static func data(type: LyricsTypes, sync: SyncTypes = .syllableSynced, rows: inout [String], krc: Bool = false) -> (LyricsData, Int) {
         var metadata = TrackMetadata(), attributes: [LyricsAttribute] = [], offset = 0, hash: String?
-        var rowIndex = 0
         while let first = rows.first {
             let line = trim(first)
             guard line.hasPrefix("["), line.hasSuffix("]"), let colon = line.firstIndex(of: ":") else { break }
             let key = String(line[line.index(after: line.startIndex)..<colon]), value = String(line[line.index(after: colon)..<line.index(before: line.endIndex)])
-            switch key { case "ar": metadata.artist = value; case "al": metadata.album = value; case "ti": metadata.title = value; case "length": if let duration = int32(value) { metadata.durationMs = Int(duration) }; case "offset": if let parsed = int32(value) { offset = Int(parsed); onOffset?(rowIndex, offset) }; default: break }
+            switch key { case "ar": metadata.artist = value; case "al": metadata.album = value; case "ti": metadata.title = value; case "length": if let duration = int32(value) { metadata.durationMs = Int(duration) }; case "offset": if let parsed = int32(value) { offset = Int(parsed) }; default: break }
             if krc && key == "hash" { hash = value } else { attributes.append(.init(key: key, value: value)) }
-            rows.removeFirst(); rowIndex += 1
+            rows.removeFirst()
         }
         return (LyricsData(file: .init(type: type, syncTypes: sync, additionalInfo: krc ? .krc(.init(attributes: attributes, hash: hash)) : .general(.init(attributes: attributes))), trackMetadata: metadata), offset)
     }
-    /// Tracks the same row preprocessing used by the canonical metadata parsers,
-    /// retaining original UTF-16 positions for accepted declarations only.
-    static func metadataOffsetObserver(_ input: String, type: LyricsRawTypes, observer: ((NSRange, Int) -> Void)?) -> ((Int, Int) -> Void)? {
-        guard let observer else { return nil }
-        var units = Array(input.utf16), positions = Array(0..<input.utf16.count)
-        if type == .lyricifyLines {
-            let marker = Array("[type:LyricifyLines]".utf16)
-            var output: [UInt16] = [], mapped: [Int] = [], index = 0
-            while index < units.count {
-                if index + marker.count <= units.count && units[index..<(index + marker.count)].elementsEqual(marker) { index += marker.count }
-                else { output.append(units[index]); mapped.append(positions[index]); index += 1 }
-            }
-            units = output; positions = mapped
-        }
-        if type == .krc {
-            let indexes = units.indices.filter { units[$0] != 13 }
-            positions = indexes.map { positions[$0] }; units = indexes.map { units[$0] }
-        } else {
-            let original = String(decoding: units, as: UTF16.self) as NSString
-            let trimmed = trim(original as String)
-            let range = original.range(of: trimmed, options: .literal)
-            if range.location != NSNotFound {
-                let indexes = range.location..<(range.location + range.length)
-                units = Array(units[indexes]); positions = Array(positions[indexes])
-            }
-        }
-        var rows: [NSRange] = [], start = 0
-        for end in 0...units.count where end == units.count || units[end] == 10 {
-            defer { start = end + 1 }
-            let text = String(decoding: units[start..<end], as: UTF16.self)
-            if type == .krc && !text.hasPrefix("[") { continue }
-            let trimmed = trim(text), local = (text as NSString).range(of: trimmed, options: .literal)
-            if !trimmed.isEmpty, local.location != NSNotFound {
-                let lower = start + local.location, upper = lower + local.length - 1
-                rows.append(NSRange(location: positions[lower], length: positions[upper] - positions[lower] + 1))
-            } else { rows.append(NSRange(location: NSNotFound, length: 0)) }
-        }
-        return { row, value in if rows.indices.contains(row), rows[row].location != NSNotFound { observer(rows[row], value) } }
+    static func matches(_ pattern: String, _ text: String) -> [NSTextCheckingResult] {
+        guard let regex = try? NSRegularExpression(pattern: pattern) else { return [] }
+        return regex.matches(in: text, range: NSRange(text.startIndex..., in: text))
+    }
+    static func capture(_ result: NSTextCheckingResult, _ index: Int, _ text: String) -> String {
+        guard index < result.numberOfRanges, result.range(at: index).location != NSNotFound else { return "" }
+        return (text as NSString).substring(with: result.range(at: index))
     }
 
     static func shifted(_ lines: [Line], _ offset: Int) throws -> [Line] {
@@ -78,45 +46,31 @@ public enum LrcParser {
     public static func parseLyrics(_ input: String) throws -> [LineInfo] {
         try parseStateMachine(input, includeAttributes: false).lines
     }
-    public static func parse(_ input: String) throws -> LyricsData { try parse(input, onOffset: nil) }
-    static func parse(_ input: String, onOffset: ((NSRange, Int) -> Void)?) throws -> LyricsData {
-        let parsed = try parseStateMachine(input, includeAttributes: true, onOffset: onOffset)
+    public static func parse(_ input: String) throws -> LyricsData {
+        let parsed = try parseStateMachine(input, includeAttributes: true)
         return LyricsData(file: .init(type: .lrc, syncTypes: .lineSynced), lines: parsed.lines.map(Line.line), trackMetadata: parsed.metadata)
-    }
-    /// Row order is needed by hosts that apply provider metadata before sorting.
-    /// Times retain the canonical parser's offset and Int32 semantics.
-    struct PlaybackEvent {
-        var timestampLocation: Int
-        var effectiveTime: Int
-    }
-    static func playbackLines(_ input: String) throws -> (events: [PlaybackEvent], offset: Int) {
-        var offset = 0, events: [PlaybackEvent] = []
-        _ = try parseStateMachine(input, includeAttributes: true, onOffset: { _, value in offset = value },
-                                  onLine: { events.append($0) })
-        return (events, offset)
     }
     private enum State { case none, awaitingState, awaitingStateLyric, attribute, attributeContent, timestamp, possiblyLyric, lyric }
     private enum TimestampPart { case none, minutes, seconds, milliseconds }
     /// A UTF-16 state machine follows the C# parser's stream behavior, including
     /// adjacent tags, text containing timestamps, metadata between lyric rows,
     /// empty EOF rows and its unchecked 32-bit timestamp arithmetic.
-    private static func parseStateMachine(_ input: String, includeAttributes: Bool, onOffset: ((NSRange, Int) -> Void)? = nil,
-                                          onLine: ((PlaybackEvent) -> Void)? = nil) throws -> (lines: [LineInfo], metadata: TrackMetadata) {
+    private static func parseStateMachine(_ input: String, includeAttributes: Bool) throws -> (lines: [LineInfo], metadata: TrackMetadata) {
         try ParseUtilities.check(input)
         let units = Array(input.utf16)
         var lines: [LineInfo] = [], metadata = TrackMetadata()
         var state = State.none, part = TimestampPart.none
         var stateStart = 0, cache: Int32 = 0, timestamp: Int32 = 0, offset: Int32 = 0
-        var timestamps: [Int32] = [], timestampLocations: [Int] = [], timestampLocation = 0
-        var attributeName = "", attributeStart = 0
+        var timestamps: [Int32] = []
+        var attributeName = ""
         var reachesEnd = false, lastIsLineBreak = false, index = 0
         func text(_ lower: Int, _ upper: Int) -> String { String(decoding: units[lower..<upper], as: UTF16.self) }
         func emit(_ upper: Int) {
             let lyric = ParseUtilities.trim(text(stateStart + 1, upper))
-            for (position, time) in timestamps.enumerated() {
+            for time in timestamps {
                 if time == -1 { break } // Sentinel used by the reference buffer.
                 let effective = Int(time &- offset)
-                onLine?(PlaybackEvent(timestampLocation: timestampLocations[position], effectiveTime: effective))
+
                 lines.append(.init(text: lyric, startTime: effective))
             }
         }
@@ -144,15 +98,13 @@ public enum LrcParser {
                 else { index -= 1; state = .lyric }
             case .none:
                 timestamps.removeAll(keepingCapacity: true)
-                timestampLocations.removeAll(keepingCapacity: true)
                 if unit == 91 { state = .awaitingState }
             case .awaitingState, .awaitingStateLyric:
                 if unit >= 48 && unit <= 57 {
-                    timestampLocation = index - 1
                     state = .timestamp; part = .minutes; stateStart = index; timestamp = 0; index -= 1
                 } else if state == .awaitingStateLyric {
                     state = .lyric; stateStart = index - 2
-                } else { state = .attribute; stateStart = index; attributeStart = index - 1 }
+                } else { state = .attribute; stateStart = index }
             case .attribute:
                 if unit == 58 {
                     if includeAttributes { attributeName = text(stateStart, index); stateStart = index + 1 }
@@ -162,7 +114,7 @@ public enum LrcParser {
                 if unit == 93 {
                     if includeAttributes {
                         let value: String
-                        if attributeName == "offset" { offset = cache; cache = 0; value = String(offset); onOffset?(NSRange(location: attributeStart, length: index - attributeStart + 1), Int(offset)) }
+                        if attributeName == "offset" { offset = cache; cache = 0; value = String(offset) }
                         else { value = text(stateStart, index) }
                         switch attributeName {
                         case "ar": metadata.artist = value
@@ -183,7 +135,7 @@ public enum LrcParser {
                     let digits = index - stateStart - 1
                     let factor: Int32 = digits > 3 ? 0 : digits == 3 ? 1 : digits == 2 ? 10 : digits == 1 ? 100 : 1000
                     timestamp = timestamp &+ (cache &* factor)
-                    timestamps.append(timestamp); timestampLocations.append(timestampLocation); part = .none; cache = 0; stateStart = index; timestamp = 0; state = .possiblyLyric
+                    timestamps.append(timestamp); part = .none; cache = 0; stateStart = index; timestamp = 0; state = .possiblyLyric
                     continue
                 }
                 switch unit {
@@ -192,7 +144,7 @@ public enum LrcParser {
                     else if part == .seconds { timestamp = (timestamp &+ cache) &* 1000; stateStart = index; cache = 0; part = .milliseconds }
                     else { throw LyricsDecodingError.invalidFormat("LRC timestamp state") }
                 case 93:
-                    timestamps.append((timestamp &+ cache) &* 1000); timestampLocations.append(timestampLocation)
+                    timestamps.append((timestamp &+ cache) &* 1000)
                     cache = 0; stateStart = index; timestamp = 0; state = .possiblyLyric; part = .none
                 default: cache = (cache &* 10) &+ (Int32(unit) &- 48)
                 }
@@ -205,11 +157,10 @@ public enum LrcParser {
 }
 
 public enum LyricifyLinesParser {
-    public static func parse(_ input: String) throws -> LyricsData { try parse(input, onOffset: nil) }
-    static func parse(_ input: String, onOffset: ((NSRange, Int) -> Void)?) throws -> LyricsData {
+    public static func parse(_ input: String) throws -> LyricsData {
         try ParseUtilities.check(input)
         var rows = ParseUtilities.trim(input.replacingOccurrences(of: "[type:LyricifyLines]", with: "")).components(separatedBy: "\n")
-        var (data, offset) = ParseUtilities.data(type: .lyricifyLines, sync: .lineSynced, rows: &rows, onOffset: ParseUtilities.metadataOffsetObserver(input, type: .lyricifyLines, observer: onOffset))
+        var (data, offset) = ParseUtilities.data(type: .lyricifyLines, sync: .lineSynced, rows: &rows)
         data.lines = try parseLyrics(rows, offset: offset).map(Line.line); return data
     }
     public static func parseLyrics(_ rows: [String], offset: Int? = nil) throws -> [LineInfo] {
@@ -226,11 +177,10 @@ public enum LyricifyLinesParser {
 }
 
 public enum QrcParser {
-    public static func parse(_ input: String) throws -> LyricsData { try parse(input, onOffset: nil) }
-    static func parse(_ input: String, onOffset: ((NSRange, Int) -> Void)?) throws -> LyricsData {
+    public static func parse(_ input: String) throws -> LyricsData {
         try ParseUtilities.check(input)
         var rows = ParseUtilities.trim(input).components(separatedBy: "\n")
-        var (data, offset) = ParseUtilities.data(type: .qrc, rows: &rows, onOffset: ParseUtilities.metadataOffsetObserver(input, type: .qrc, observer: onOffset))
+        var (data, offset) = ParseUtilities.data(type: .qrc, rows: &rows)
         data.lines = try parseLyrics(rows, offset: offset); return data
     }
     public static func parseLyrics(_ rows: [String], offset: Int? = nil) throws -> [Line] {
@@ -253,12 +203,11 @@ public enum LyricifySyllableParser {
         public init(line: SyllableLineInfo = .init(), isBackgroundVocals: Bool? = nil) { self.line = line; self.isBackgroundVocals = isBackgroundVocals }
         public var isBracketedLyrics: Bool { (line.text.hasPrefix("(") || line.text.hasPrefix("（")) && (line.text.hasSuffix(")") || line.text.hasSuffix("）")) }
     }
-    public static func parse(_ input: String) throws -> LyricsData { try parse(input, onOffset: nil) }
-    static func parse(_ input: String, onOffset: ((NSRange, Int) -> Void)?) throws -> LyricsData {
+    public static func parse(_ input: String) throws -> LyricsData {
         try ParseUtilities.check(input)
         var rows = ParseUtilities.trim(input).components(separatedBy: "\n")
         // The reference parser reports QRC in File.Type, including LYS input.
-        var (data, offset) = ParseUtilities.data(type: .qrc, rows: &rows, onOffset: ParseUtilities.metadataOffsetObserver(input, type: .lyricifySyllable, observer: onOffset))
+        var (data, offset) = ParseUtilities.data(type: .qrc, rows: &rows)
         data.lines = try parseLyrics(rows, offset: offset); return data
     }
     public static func parseLyrics(_ rows: [String], offset: Int? = nil) throws -> [Line] {
@@ -294,11 +243,10 @@ public enum LyricifySyllableParser {
 }
 
 public enum KrcParser {
-    public static func parse(_ input: String) throws -> LyricsData { try parse(input, onOffset: nil) }
-    static func parse(_ input: String, onOffset: ((NSRange, Int) -> Void)?) throws -> LyricsData {
+    public static func parse(_ input: String) throws -> LyricsData {
         try ParseUtilities.check(input)
         var rows = krcRows(input).filter { $0.hasPrefix("[") }
-        var (data, offset) = ParseUtilities.data(type: .krc, rows: &rows, krc: true, onOffset: ParseUtilities.metadataOffsetObserver(input, type: .krc, observer: onOffset))
+        var (data, offset) = ParseUtilities.data(type: .krc, rows: &rows, krc: true)
         var lines = try parseLyrics(rows, offset: offset)
         if KrcTranslationParser.checkKrcTranslation(input), let translations = try KrcTranslationParser.getTranslationFromKrc(input) {
             for index in lines.indices where index < translations.count {

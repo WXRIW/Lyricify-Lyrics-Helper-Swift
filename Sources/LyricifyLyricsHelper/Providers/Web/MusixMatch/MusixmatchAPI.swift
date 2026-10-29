@@ -1,7 +1,6 @@
 import Foundation
 
 public struct MusixmatchOptions: Sendable {
-    public enum RequestRetryPolicy: Sendable { case upstream, tokenRenewalOnly }
     public var apiBaseURL = "https://apic.musixmatch.com/ws/1.1/"
     public var appID = "android-player-v1.0"
     public var userAgent: String? = "Dalvik/2.1.0 (Linux; U; Android 13)"
@@ -12,7 +11,6 @@ public struct MusixmatchOptions: Sendable {
     public var sendAsync: (@Sendable (URLRequest) async throws -> HTTPResponse)?
     public var minimumRequestInterval: TimeInterval = 0.25
     public var requestRetryCount = 5
-    public var requestRetryPolicy: RequestRetryPolicy = .upstream
     public var resultRetryCount = 5
     public var sleep: @Sendable (TimeInterval) async throws -> Void = { seconds in
         if seconds > 0 { try await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000)) }
@@ -142,9 +140,6 @@ public actor MusixmatchAPI {
             catch WebAPIError.captcha { throw WebAPIError.captcha }
             catch {
                 try check(expected)
-                if options.requestRetryPolicy == .tokenRenewalOnly {
-                    guard case WebAPIError.serviceStatus(401, let hint) = error, hint?.lowercased() == "renew" else { throw error }
-                }
                 lastError = error
             }
             if attempt + 1 < options.requestRetryCount { try await options.sleep(min(0.5 * pow(2, Double(attempt)), 2)); try check(expected) }
