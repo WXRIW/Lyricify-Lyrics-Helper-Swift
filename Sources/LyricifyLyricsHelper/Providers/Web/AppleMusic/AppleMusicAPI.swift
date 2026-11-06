@@ -40,8 +40,14 @@ public actor AppleMusicAPI {
     }
     /// The complete response remains available, including lyrics and syllable-lyrics relationships.
     public func getLyricsContainer(songID: String, locale: String = "zh-hans-cn") async throws -> JSONValue {
+        try await getLyricsContainer(songID: songID, locale: locale, pronunciationScript: nil)
+    }
+    /// Requests a source pronunciation track using Apple's script parameter.
+    public func getLyricsContainer(songID: String, locale: String, pronunciationScript: String?) async throws -> JSONValue {
         let expected = generation, resolved = try await resolveRegion(); try check(expected)
-        return try await authorized("https://amp-api.music.apple.com/v1/catalog/\(resolved.storefront)/songs/\(WebClient.path(songID))", query: ["include[songs]": "syllable-lyrics", "extend": "ttmlLocalizations", "l": locale], locale: locale)
+        var query = ["include[songs]": "syllable-lyrics", "extend": "ttmlLocalizations", "l": locale]
+        query["l[script]"] = pronunciationScript
+        return try await authorized("https://amp-api.music.apple.com/v1/catalog/\(resolved.storefront)/songs/\(WebClient.path(songID))", query: query, locale: locale)
     }
     /// Adds the convenience ttml field without deleting the unmodified response container.
     public func getLyrics(songID: String, locale: String = "zh-hans-cn") async throws -> JSONValue {
