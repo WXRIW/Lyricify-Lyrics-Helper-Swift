@@ -111,7 +111,7 @@ def demos(upstream, runner):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["check", "generate", "verify", "demos"])
+    parser.add_argument("action", choices=["check", "generate", "verify", "demos", "verify-providers"])
     parser.add_argument("--upstream", type=Path)
     parser.add_argument("--dotnet", default=shutil.which("dotnet") or "dotnet")
     args = parser.parse_args()
@@ -123,6 +123,15 @@ def main():
     runner = build(args.upstream, args.dotnet)
     if args.action == "demos":
         demos(args.upstream.resolve(), runner)
+        return
+    if args.action == "verify-providers":
+        fixture = FIXTURES.parent / "ProviderReference/observations.json"
+        with tempfile.TemporaryDirectory(prefix="lyrics-provider-reference-") as temporary:
+            output = Path(temporary) / "observations.json"
+            subprocess.run(runner + ["--providers", str(fixture), str(output)], check=True)
+            if read(fixture) != read(output):
+                raise ValueError("Fresh C# provider observations differ from the committed fixture")
+        print("All 17 fresh C# provider observations match committed fixtures")
         return
     with tempfile.TemporaryDirectory(prefix="lyrics-reference-") as temporary:
         output = Path(temporary) / "expected.json"

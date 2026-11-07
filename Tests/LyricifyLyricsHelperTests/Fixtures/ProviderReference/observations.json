@@ -1,0 +1,204 @@
+{
+  "upstreamCommit": "3fc579b029c24a1f54ebb2fd002ee3624c85c7e7",
+  "qrc": [
+    {
+      "id": "literal-quotes",
+      "input": "<QrcInfos><Lyric_1 LyricContent=\"[1000,1000]甲\"(1000,500)乙\"&lt;&amp;(1500,500)\n[3000,1000]后续(3000,1000)\" /></QrcInfos>",
+      "element": "Lyric_1",
+      "attribute": "LyricContent",
+      "value": "[1000,1000]甲\"(1000,500)乙\"<&(1500,500)\n[3000,1000]后续(3000,1000)"
+    },
+    {
+      "id": "numeric-reference-rule",
+      "input": "<QrcInfos><Lyric_1 LyricContent=\"[1000,1000]&quot;A&quot; &amp; &lt;B&gt; &#x4F60;&#128512;(1000,1000)\" /></QrcInfos>",
+      "element": "Lyric_1",
+      "attribute": "LyricContent",
+      "value": "[1000,1000]\"A\" & <B> &#x4F60;&#128512;(1000,1000)"
+    },
+    {
+      "id": "literal-attribute-whitespace",
+      "input": "<QrcInfos><Lyric_1 LyricContent=\"[1000,1000]First(1000,1000)\r\n[3000,1000]Next\trow(3000,1000)\" /></QrcInfos>",
+      "element": "Lyric_1",
+      "attribute": "LyricContent",
+      "value": "[1000,1000]First(1000,1000)\r\n[3000,1000]Next\trow(3000,1000)"
+    },
+    {
+      "id": "cdata-attribute-like-text",
+      "input": "<root><miniversion=\"1\"/><content><![CDATA[[00:01]Use foo=\"a\n\tb\" & keep it]]></content></root>",
+      "element": "content",
+      "value": "[00:01]Use foo=\"a\n\tb\" &amp; keep it"
+    },
+    {
+      "id": "legacy-cdata-bare-amp",
+      "input": "<root><miniversion=\"1\"/><content><![CDATA[[00:01]A & B]]></content></root>",
+      "element": "content",
+      "value": "[00:01]A &amp; B"
+    }
+  ],
+  "apple": [
+    {
+      "id": "first-ttml",
+      "input": {
+        "data": [
+          {
+            "relationships": {
+              "syllable-lyrics": {
+                "data": [
+                  {
+                    "attributes": {
+                      "ttml": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "value": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+    },
+    {
+      "id": "localized-authoritative",
+      "input": {
+        "data": [
+          {
+            "relationships": {
+              "syllable-lyrics": {
+                "data": [
+                  {
+                    "attributes": {
+                      "ttmlLocalizations": "<tt>Untimed</tt>",
+                      "ttml": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "value": null
+    },
+    {
+      "id": "no-later-entry-fallback",
+      "input": {
+        "data": [
+          {
+            "relationships": {
+              "syllable-lyrics": {
+                "data": [
+                  {
+                    "attributes": {
+                      "ttml": ""
+                    }
+                  },
+                  {
+                    "attributes": {
+                      "ttml": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "value": null
+    },
+    {
+      "id": "no-direct-fallback",
+      "input": {
+        "data": [
+          {
+            "attributes": {
+              "ttml": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+            }
+          }
+        ]
+      },
+      "value": null
+    },
+    {
+      "id": "no-root-fallback",
+      "input": {
+        "ttml": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+      },
+      "value": null
+    },
+    {
+      "id": "no-lyrics-relation-fallback",
+      "input": {
+        "data": [
+          {
+            "relationships": {
+              "lyrics": {
+                "data": [
+                  {
+                    "attributes": {
+                      "ttml": "<tt><p begin=\"1s\" end=\"2s\">Text</p></tt>"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "value": null
+    },
+    {
+      "id": "missing-end",
+      "input": {
+        "data": [
+          {
+            "relationships": {
+              "syllable-lyrics": {
+                "data": [
+                  {
+                    "attributes": {
+                      "ttml": "<tt><p begin=\"1s\">Text</p></tt>"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "value": null
+    }
+  ],
+  "qq": [
+    {
+      "id": "encrypted-main",
+      "input": "<root><content>AF20D608000E928EBD4FBB4B00115491A969308F63074B47D336139D396C0CA0</content></root>",
+      "value": {
+        "Lyrics": "[1000,2000]Interop(1000,2000)",
+        "Trans": ""
+      }
+    },
+    {
+      "id": "bad-main-readable-translation",
+      "input": "<root><content>broken</content><contentts><![CDATA[[00:01]Translation]]></contentts></root>",
+      "value": {
+        "Lyrics": "",
+        "Trans": "[00:01]Translation"
+      }
+    },
+    {
+      "id": "all-bad",
+      "input": "<root><content>broken</content></root>",
+      "value": null
+    },
+    {
+      "id": "plain-qrc-is-not-plain-lrc",
+      "input": "<root><content><![CDATA[[1000,1000]Main(1000,1000)]]></content></root>",
+      "value": null
+    },
+    {
+      "id": "roma-is-not-original-contract",
+      "input": "<root><contentroma><![CDATA[[00:01]reading]]></contentroma></root>",
+      "value": null
+    }
+  ]
+}

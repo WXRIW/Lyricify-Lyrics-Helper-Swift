@@ -27,6 +27,18 @@ canonical 时间为整数毫秒；可缺失时间为 `Int?`，0 是有效值。`
 
 `TtmlParser.parse` 默认开启简体替换与发音；两者可以分别关闭，并可传 `diagnostic` 回调。非法／超限 TTML 返回空模型；多数其他 parser 对无效数值或结构抛 `LyricsDecodingError`。默认入口对 unknown 与三个上游未接入容器返回 `nil`。
 
+### 上游对齐与应用投影
+
+标准接口和行为以固定 C# 提交 `3fc579b029c24a1f54ebb2fd002ee3624c85c7e7` 为依据；应用显示、导入与选用策略由 Core 适配，平台差异单独记录并回归。原版 `ParseHelper` 只收歌词字符串，文件字节解码属于应用导入边界。
+
+QQ 标准 API 按 `GetLyricsAsync`：各轨解密失败跳过，只有十六进制格式错误且识别为 LRC 时使用明文；解密文本包含 `<?xml` 才读 `Lyric_1`，此时 XML 错误传播；标准返回仅采用原文与译文决定可用性。Swift response 保留原始 XML 等既有平台字段，但不将 App 发音轨恢复或主轨验证策略冒充原版返回契约。
+
+Apple 标准归一化按 `LyricResponse.NormalizeTtml`：只读第一个 song 的第一个 `syllable-lyrics` 记录，非空 `ttmlLocalizations` 权威，否则取 `ttml`；候选必须同时含字面 `begin=` 和 `end=`。不扫描后续项／`lyrics` 关系／直接记录／根字段；App 的可用性选择与 Atmos 元数据从 raw 容器在 Core 处理。
+
+`QrcXMLUtils` 保留原版引号、裸 `&` 和字符引用规则。Foundation 属性换行的等价适配跳过 CDATA；这与 App 对合法 XML 的来源保真读取分开，不能以 App 预期覆盖 C# 输出。输入大小与 DTD／外部实体拒绝仍是明确的平台安全差异。
+
+`Fixtures/ProviderReference/observations.json` 的 17 组值由未修改的 C# `XmlUtils`、QQ API 和 Apple `NormalizeTtml` 实际运行生成。通过 `python3 Scripts/reference.py verify-providers --upstream /clean/pinned/checkout` 可重跑比较，不能用 Swift 输出更新预期。既有 `verify` 继续验证 28 组解析、模型与生成器观察。
+
 ### 生成与处理
 
 `GenerateHelper.generateString(_:lyricsType:newline:)` 返回可用字符串，空或不支持的目标返回 `nil`。具体生成器保留格式特有选项，默认 LF；需要另一环境换行时显式传 `newline`。

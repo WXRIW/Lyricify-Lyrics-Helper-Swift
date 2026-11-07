@@ -156,9 +156,9 @@ final class WebAPITests: XCTestCase {
         XCTAssertEqual(query(requests[0])["iid"], "install"); XCTAssertEqual(query(requests[0])["_rticket"], "1000")
         XCTAssertEqual(requests[1].url?.path, "/luna/h5/seo_track")
     }
-    func testAppleLocaleRawFallbackAndNoTrim() async throws {
+    func testAppleLocaleStandardTTMLAndNoTrim() async throws {
         let raw = "  <tt begin=\"1\" end=\"2\">源</tt>  "
-        let container: JSONValue = ["data": [["relationships": ["lyrics": ["data": [["attributes": ["ttml": .string(raw), "extra": true]]]]]]]]
+        let container: JSONValue = ["data": [["relationships": ["syllable-lyrics": ["data": [["attributes": ["ttml": .string(raw), "extra": true]]]]]]]]
         let mock = WebQueueTransport([HTTPResponse(data: try container.encoded())])
         let api = AppleMusicAPI(transport: mock, mediaUserToken: "synthetic-user", accessToken: try jwt())
         try await api.setStorefrontCache("cn", language: "zh-Hans-CN")
@@ -170,7 +170,7 @@ final class WebAPITests: XCTestCase {
         XCTAssertEqual(request.value(forHTTPHeaderField: "media-user-token"), "synthetic-user")
         XCTAssertNil(request.value(forHTTPHeaderField: "Music-User-Token"))
     }
-    func testAppleWhitespaceLocalizationsDoNotHideUsableRawTTML() {
+    func testAppleWhitespaceLocalizationUsesPlainFieldWithoutCrossRelationshipFallback() {
         let raw = "  <tt begin=\"1\" end=\"2\">源</tt>  "
         let fieldFallback: JSONValue = ["data": [["relationships": ["syllable-lyrics": ["data": [["attributes": [
             "ttmlLocalizations": " \n\t", "ttml": .string(raw)
@@ -181,7 +181,7 @@ final class WebAPITests: XCTestCase {
             "syllable-lyrics": ["data": [["attributes": ["ttmlLocalizations": " \n", "ttml": "\t"]]]],
             "lyrics": ["data": [["attributes": ["ttml": .string(raw)]]]]
         ]]]]
-        XCTAssertEqual(AppleMusicAPI.rawTTML(in: relationFallback), raw)
+        XCTAssertNil(AppleMusicAPI.rawTTML(in: relationFallback))
         XCTAssertNil(AppleMusicAPI.rawTTML(in: ["ttml": " \n\t"]))
     }
     func testAppleWebTokenExtractionAndStorefrontInitialization() async throws {

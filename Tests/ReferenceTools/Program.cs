@@ -11,8 +11,13 @@ CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
 CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
 CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.InvariantCulture;
-// No reference operation may issue a request, including accidental future calls.
+// Parsing observations reject requests. Provider observations replace this
+// client with an in-memory handler; neither mode contacts a real service.
 Lyricify.Lyrics.Providers.Web.BaseApi.HttpClient = new HttpClient(new RejectNetwork());
+if (args.Length == 3 && args[0] == "--providers") {
+    await ProviderReferenceObserver.Export(args[1], args[2]);
+    return;
+}
 if (args.Length != 2) throw new ArgumentException("Usage: LyricsReference manifest.json output.json");
 if (args[0] == "--api") {
     File.WriteAllText(args[1], API().ToString(Formatting.Indented) + "\n", new System.Text.UTF8Encoding(false));

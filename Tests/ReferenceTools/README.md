@@ -1,6 +1,6 @@
 # C# 参考运行器
 
-此测试工具观察上游提交 `3fc579b029c24a1f54ebb2fd002ee3624c85c7e7` 的未修改产品源码，不执行上游 Demo。Demo 当前会发起真实 LRCLIB 请求；本运行器拒绝经由 `BaseApi.HttpClient` 的所有请求，只调用离线解析器、生成器和模型工具。在新机器上恢复 NuGet 依赖可能需要访问 NuGet 网络；执行构建后的夹具运行器不需要任何服务。
+此测试工具观察上游提交 `3fc579b029c24a1f54ebb2fd002ee3624c85c7e7` 的未修改产品源码，不执行上游 Demo。Demo 当前会发起真实 LRCLIB 请求；解析观察模式拒绝经由 `BaseApi.HttpClient` 的所有请求；provider 观察模式以纯内存 HTTP handler 调用原版源 API，也不联系真实服务。在新机器上恢复 NuGet 依赖可能需要访问 NuGet 网络；执行构建后的夹具运行器不需要任何服务。
 
 从 Swift 包根目录运行：
 
@@ -11,6 +11,7 @@ python3 Scripts/reference.py check
 # Read a clean, separate checkout of the pinned C# revision.
 python3 Scripts/reference.py generate --upstream /path/to/Lyricify-Lyrics-Helper
 python3 Scripts/reference.py verify --upstream /path/to/Lyricify-Lyrics-Helper
+python3 Scripts/reference.py verify-providers --upstream /path/to/Lyricify-Lyrics-Helper
 
 # Optional: original demo outputs remain local and ignored.
 python3 Scripts/reference.py demos --upstream /path/to/Lyricify-Lyrics-Helper
@@ -29,3 +30,5 @@ DTO 模式为版本 1。每次操作要么返回 `status: value` 及显式可为
 原 Demo 歌词不会复制到公开夹具。`demos` 将完整观察结果写入被忽略的 `.work/upstream-demos/`，并将不含文本、只有哈希／数量的摘要写入 `Fixtures/Reference/upstream-demo-summary.json`。`AppleSyllableDemo.txt` 是 Apple JSON 容器：其原始统一解析器结果为 null 是正确的。另行标注的本地派生案例提取 `data[0].attributes.ttml`，用以测试实际的 69 行 TTML；它不会改变原始案例的含义。不再需要时删除 `.work`、`bin` 和 `obj`；均可通过这些工具及固定检出重新生成。
 
 上游源码采用 Apache-2.0；复制或改编时保留本包的 LICENSE/NOTICE。缓存的 Newtonsoft.Json 13.0.3 和 SharpZipLib 1.4.2 包元数据声明为 MIT。检查过的 CHTCHSConv 1.0.0 包没有许可证声明或随附许可证，只有 Microsoft 下载链接。本运行器将其作为外部测试依赖引用，不重新分发其 DLL 或表格。在公开 Swift 产品中复用该依赖的实现／数据，需要另行记录来源决定。上游许可证不意味着有权重新分发其 Demo 中的商业歌曲歌词，因此此处仅包含合成夹具文本。
+
+`verify-providers` 通过 `ProviderReferenceObserver.cs` 对标准源行为作离线观察，并与 `Fixtures/ProviderReference/observations.json` 比较。17 组输入全为合成文本，覆盖 QRC 裸引号／属性空白／CDATA／字符引用、QQ 主辅轨返回规则、Apple 首项和 localized 权威性；QQ 请求被内存 HTTP handler 接管，不联系真实服务。此观察器不改变任何上游产品源码，也不改变原版未支持容器的含义。

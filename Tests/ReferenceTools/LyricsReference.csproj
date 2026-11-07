@@ -10,6 +10,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Program.cs" />
+    <Compile Include="ProviderReferenceObserver.cs" />
     <Compile Include="$(UpstreamRoot)/Lyricify.Lyrics.Helper/**/*.cs" Exclude="$(UpstreamRoot)/Lyricify.Lyrics.Helper/obj/**;$(UpstreamRoot)/Lyricify.Lyrics.Helper/bin/**" />
     <PackageReference Include="CHTCHSConv" Version="1.0.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />

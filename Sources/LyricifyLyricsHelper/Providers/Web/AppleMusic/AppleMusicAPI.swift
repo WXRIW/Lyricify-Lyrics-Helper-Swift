@@ -49,26 +49,29 @@ public actor AppleMusicAPI {
         query["l[script]"] = pronunciationScript
         return try await authorized("https://amp-api.music.apple.com/v1/catalog/\(resolved.storefront)/songs/\(WebClient.path(songID))", query: query, locale: locale)
     }
-    /// Adds the convenience ttml field without deleting the unmodified response container.
+    /// Mirrors C# LyricResponse.NormalizeTtml. The complete source response is
+    /// available separately through getLyricsContainer.
     public func getLyrics(songID: String, locale: String = "zh-hans-cn") async throws -> JSONValue {
         var result = try await getLyricsContainer(songID: songID, locale: locale)
-        if let ttml = Self.rawTTML(in: result), ttml.contains("begin="), ttml.contains("end=") { result["ttml"] = .string(ttml) }
+        result["ttml"] = Self.rawTTML(in: result).map(JSONValue.string) ?? .null
         return result
     }
     public func getTTML(songID: String, locale: String = "zh-hans-cn") async throws -> String? { Self.rawTTML(in: try await getLyricsContainer(songID: songID, locale: locale)) }
+    /// C# LyricResponse.NormalizeTtml selects only the first song and first
+    /// syllable-lyrics record. A nonempty localization is authoritative even
+    /// when it has no timeline; another field or record is not a fallback.
     public nonisolated static func rawTTML(in response: JSONValue) -> String? {
-        for song in response["data"].arrayValue ?? [] {
-            for relation in ["syllable-lyrics", "lyrics"] {
-                for item in song["relationships"][relation]["data"].arrayValue ?? [] {
-                    let attributes = item["attributes"]
-                    for key in ["ttmlLocalizations", "ttml"] {
-                        if case .string(let raw) = attributes[key], !raw.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { return raw }
-                    }
-                }
-            }
-        }
-        if case .string(let raw) = response["ttml"], !raw.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { return raw }
-        return nil
+        let attributes = response["data"][0]["relationships"]["syllable-lyrics"]["data"][0]["attributes"]
+        let localized: String?
+        if case .string(let value) = attributes["ttmlLocalizations"], !value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { localized = value }
+        else { localized = nil }
+        let selected: String?
+        if let localized { selected = localized }
+        else if case .string(let value) = attributes["ttml"] { selected = value }
+        else { selected = nil }
+        guard let selected, !selected.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+              selected.contains("begin="), selected.contains("end=") else { return nil }
+        return selected
     }
     private func invalidate() {
         generation += 1

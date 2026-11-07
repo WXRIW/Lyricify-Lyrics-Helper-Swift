@@ -103,21 +103,32 @@ public actor QQMusicAPI {
         return value
     }
     public func getLyrics(id: String) async throws -> QQMusicLyricsResponse? {
-        let raw = try await getLyricsRaw(id: id)
+        try Self.decodeLyrics(try await getLyricsRaw(id: id))
+    }
+    /// Mirrors QQMusic/Api.cs:GetLyricsAsync without application selection policy.
+    private nonisolated static func decodeLyrics(_ raw: String) throws -> QQMusicLyricsResponse? {
         let fields = try QQXMLFields.parse(raw.replacingOccurrences(of: "<!--", with: "").replacingOccurrences(of: "-->", with: ""))
         var response = QQMusicLyricsResponse(rawXML: raw)
-        for (key, target) in [("content", 0), ("contentts", 1), ("contentroma", 2)] {
+        for key in ["content", "contentts", "contentroma"] {
             guard let encoded = fields[key], !encoded.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { continue }
-            let text: String
-            if let decrypted = try? LyricsCrypto.decodeQRC(encoded) { text = decrypted }
-            else if encoded.contains("[") && encoded.contains(":") { text = encoded }
-            else { continue }
-            let lyric = text.contains("<") ? (try? QQXMLFields.parse(text)["LyricContent"]) ?? text : text
-            if target == 0 { response.lyrics = lyric }
-            else if target == 1 { response.translation = lyric }
-            else { response.pronunciation = lyric }
+            let decoded: String
+            do { decoded = try LyricsCrypto.decodeQRC(encoded) }
+            catch LyricsDecodingError.invalidFormat("hexadecimal") {
+                // The reference only considers plaintext LRC after hex-format
+                // failure; arbitrary raw QRC/XML is not a fallback format.
+                guard TypeHelper.isLyricsType(encoded, type: .lrc) else { continue }
+                decoded = encoded
+            } catch { continue }
+            let lyric: String
+            if decoded.contains("<?xml") { lyric = try QQXMLFields.embeddedLyric(decoded) ?? "" }
+            else { lyric = decoded }
+            guard !lyric.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { continue }
+            // The fixed C# response exposes only Lyrics and Trans. Its roma
+            // mapping is traversed but is not assigned to the returned DTO.
+            if key == "content" { response.lyrics = lyric }
+            else if key == "contentts" { response.translation = lyric }
         }
-        return response.lyrics.isEmpty && response.translation.isEmpty && response.pronunciation.isEmpty ? nil : response
+        return response.lyrics.isEmpty && response.translation.isEmpty ? nil : response
     }
     public func getSongLink(songMid: String) async throws -> String {
         let guid = String((0..<10).map { _ in Character(String(Int.random(in: 0...9))) })
@@ -150,12 +161,10 @@ public actor QQMusicAPI {
 private enum QQXMLFields {
     static func parse(_ text: String) throws -> [String: String] {
         let root = try QrcXMLUtils.create(text)
-        var fields: [String: String] = [:]
-        let nodes = QrcXMLUtils.recursionFindElement(root, mapping: ["content": "content", "contentts": "contentts", "contentroma": "contentroma"])
-        for (key, node) in nodes { fields[key] = node.text }
-        for node in [root] + root.descendants {
-            if let content = node.attributes["LyricContent"] { fields["LyricContent"] = content }
-        }
-        return fields
+        return QrcXMLUtils.recursionFindElement(root, mapping: ["content": "content", "contentts": "contentts", "contentroma": "contentroma"]).mapValues(\.text)
+    }
+    static func embeddedLyric(_ text: String) throws -> String? {
+        let root = try QrcXMLUtils.create(text)
+        return QrcXMLUtils.recursionFindElement(root, mapping: ["Lyric_1": "lyric"])["lyric"]?.attributes["LyricContent"]
     }
 }

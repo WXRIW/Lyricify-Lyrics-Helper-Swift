@@ -25,7 +25,11 @@ public enum QrcXMLUtils {
     }
     private static func preserveAttributeWhitespace(_ text: String) -> String {
         let result = NSMutableString(string: text)
+        // Foundation's attribute-whitespace workaround must not encode lyric
+        // text inside CDATA; .NET XmlDocument leaves that text literal.
+        let cdata = ParseUtilities.matches(#"(?s)<!\[CDATA\[.*?\]\]>"#, text).map(\.range)
         for match in ParseUtilities.matches(#"(?s)\s[\w:.-]+\s*=\s*\"([^\"]*)\""#, text).reversed() {
+            guard !cdata.contains(where: { NSIntersectionRange($0, match.range).length > 0 }) else { continue }
             let value = ParseUtilities.capture(match, 1, text).replacingOccurrences(of: "\r", with: "&#13;").replacingOccurrences(of: "\n", with: "&#10;").replacingOccurrences(of: "\t", with: "&#9;")
             result.replaceCharacters(in: match.range(at: 1), with: value)
         }
