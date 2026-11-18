@@ -4,7 +4,7 @@ public actor KugouAPI {
     private let client: WebClient
     public init(transport: any HTTPTransport = URLSessionTransport()) { client = WebClient(transport: transport) }
     public func getSearchSong(keywords: String) async throws -> JSONValue {
-        try await client.json(WebClient.request("https://mobilecdn.kugou.com/api/v3/search/song", query: ["format": "json", "keyword": keywords, "page": "1", "pagesize": "20", "showtype": "1"]))
+        try await client.json(WebClient.request("https://mobiles.kugou.com/api/v3/search/song", query: ["format": "json", "keyword": keywords, "page": "1", "pagesize": "20", "showtype": "1"]))
     }
     /// Duration is milliseconds, matching the C# API.
     public func getSearchLyrics(keywords: String? = nil, duration: Int? = nil, hash: String? = nil) async throws -> JSONValue {
